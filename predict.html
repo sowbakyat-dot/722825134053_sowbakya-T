@@ -1,0 +1,93 @@
+{% extends 'base.html' %}
+{% block title %}Predict — CarInvest AI{% endblock %}
+
+{% block content %}
+<div class="container py-4" style="max-width: 700px;">
+  <div class="text-center mb-4">
+    <h2 class="fw-bold"><i class="fas fa-search-dollar me-2 text-primary"></i>Car Resale Predictor</h2>
+    <p class="text-muted">Fill in the details below to get an instant resale price prediction.</p>
+  </div>
+
+  <div class="card shadow border-0">
+    <div class="card-body p-4">
+      <form method="POST" action="{% url 'result' %}" novalidate>
+        {% csrf_token %}
+
+        <!-- Brand & Model -->
+        <div class="row g-3 mb-3">
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Brand</label>
+            <select name="brand" class="form-select" required>
+              {% for val, label in form.brand.field.choices %}
+                <option value="{{ val }}">{{ label }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Model</label>
+            <select name="model" class="form-select" required>
+              {% for val, label in form.model.field.choices %}
+                <option value="{{ val }}">{{ label }}</option>
+              {% endfor %}
+            </select>
+          </div>
+        </div>
+
+        <!-- Year & Mileage -->
+        <div class="row g-3 mb-3">
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Year</label>
+            <input type="number" name="year" class="form-control"
+                   min="2000" max="2024" placeholder="e.g. 2019" required/>
+            <div class="form-text">Between 2000 and 2024</div>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Mileage (km)</label>
+            <input type="number" name="mileage" class="form-control"
+                   min="0" max="500000" placeholder="e.g. 45000" required/>
+            <div class="form-text">0 – 500,000 km</div>
+          </div>
+        </div>
+
+        <!-- Fuel Type & Transmission -->
+        <div class="row g-3 mb-4">
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Fuel Type</label>
+            <select name="fuel_type" class="form-select" required>
+              {% for val, label in form.fuel_type.field.choices %}
+                <option value="{{ val }}">{{ label }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Transmission</label>
+            <select name="transmission" class="form-select" required>
+              {% for val, label in form.transmission.field.choices %}
+                <option value="{{ val }}">{{ label }}</option>
+              {% endfor %}
+            </select>
+          </div>
+        </div>
+
+        <!-- Form errors -->
+        {% if form.errors %}
+          <div class="alert alert-danger py-2">
+            Please correct the errors below.
+            {% for field in form %}
+              {% for error in field.errors %}
+                <div><strong>{{ field.label }}:</strong> {{ error }}</div>
+              {% endfor %}
+            {% endfor %}
+          </div>
+        {% endif %}
+
+        <div class="d-grid">
+          <button type="submit" class="btn btn-primary btn-lg fw-semibold">
+            <i class="fas fa-magic me-2"></i>Predict Resale Price
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

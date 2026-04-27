@@ -1,0 +1,2001 @@
+Brand,Model,Year,Mileage,FuelType,Transmission,SellingPrice
+Hyundai,Sedan,2021,41133,Electric,Manual,22770.896337118567
+Toyota,SUV,2008,102628,Diesel,Manual,11227.991649991898
+Porsche,Sedan,2019,81946,Hybrid,Automatic,65316.36431125234
+Land Rover,Hatchback,2013,90058,Electric,Automatic,35642.419439827674
+Ferrari,Convertible,2023,145167,Petrol,Automatic,75405.8746374352
+Kia,Sedan,2023,156542,Hybrid,Automatic,14279.04899848908
+Porsche,Sedan,2016,48129,Petrol,Automatic,59546.29121891619
+Honda,Coupe,2009,13531,Petrol,Manual,15714.330181394722
+Hyundai,Convertible,2014,42038,Hybrid,Manual,16232.254484668467
+Lamborghini,SUV,2021,92939,Hybrid,Manual,103399.20007186108
+Audi,Hatchback,2009,47674,Hybrid,Automatic,22183.38224903986
+Hyundai,SUV,2020,132572,Hybrid,Automatic,11992.646660018387
+Ferrari,Convertible,2011,34831,Hybrid,Manual,109571.8149396677
+Ferrari,Sedan,2013,62174,Petrol,Automatic,93605.10041550876
+Kia,Sedan,2007,16279,Diesel,Automatic,13874.103891287557
+Honda,Convertible,2019,174292,Diesel,Automatic,11735.334996899694
+Toyota,Sedan,2020,65610,Hybrid,Manual,21347.88900015992
+Kia,Sedan,2022,188791,Petrol,Manual,6145.364036703742
+Kia,Sedan,2018,58051,Diesel,Automatic,16043.446395879475
+Audi,Hatchback,2007,61652,Diesel,Automatic,16236.4539056851
+Ford,Hatchback,2016,70524,Diesel,Automatic,13976.133754023642
+Honda,Coupe,2013,11470,Petrol,Automatic,17077.411634396572
+Mercedes,SUV,2011,177870,Hybrid,Manual,12261.773881906873
+Kia,Convertible,2013,58473,Hybrid,Automatic,13314.743811310711
+Bugatti,Convertible,2017,155952,Hybrid,Manual,97866.74997707969
+Aston Martin,Convertible,2022,49439,Electric,Manual,102238.0015717083
+Ford,Coupe,2009,19308,Electric,Manual,17949.132248763173
+Mercedes,Hatchback,2017,96563,Electric,Automatic,27232.62856687646
+Bugatti,Coupe,2008,40081,Petrol,Manual,112425.04932943286
+Honda,Convertible,2006,186455,Diesel,Manual,8722.47854346424
+BMW,SUV,2020,14837,Diesel,Automatic,32965.88405801886
+Bugatti,Sedan,2013,188223,Petrol,Automatic,56249.132257176476
+Lamborghini,Hatchback,2013,123128,Petrol,Automatic,63203.27530796642
+Ford,Hatchback,2010,172896,Hybrid,Manual,7763.51646440379
+Porsche,Coupe,2015,169145,Hybrid,Automatic,35918.39471443765
+Bugatti,Hatchback,2005,117651,Electric,Manual,89029.03638004776
+Bentley,Convertible,2008,102624,Electric,Manual,59106.78369318862
+BMW,Convertible,2017,162371,Petrol,Automatic,10431.694583891152
+Ferrari,Coupe,2017,194933,Electric,Manual,55327.07726200497
+Ferrari,Convertible,2017,35063,Diesel,Manual,118791.52939406909
+Land Rover,SUV,2006,74453,Petrol,Manual,25566.274306577267
+Lamborghini,Coupe,2013,107166,Petrol,Manual,68512.81006411891
+Bugatti,SUV,2012,19506,Diesel,Automatic,143017.68144919575
+Bugatti,Sedan,2011,118604,Hybrid,Manual,101341.04546442014
+Land Rover,SUV,2008,31026,Hybrid,Automatic,36728.958225677954
+Aston Martin,Sedan,2022,163744,Diesel,Manual,46688.63574384552
+Aston Martin,Sedan,2007,174489,Diesel,Manual,28465.795137441462
+Land Rover,SUV,2010,57413,Electric,Automatic,36353.28235965945
+Aston Martin,Coupe,2016,70066,Petrol,Manual,61402.59661105962
+Audi,Convertible,2016,195285,Electric,Manual,10204.45302439913
+Bugatti,Convertible,2012,55971,Diesel,Manual,126551.17377727323
+Hyundai,Sedan,2005,163353,Electric,Manual,6510.812082391157
+Toyota,Sedan,2008,118978,Diesel,Manual,13178.604959987077
+Bentley,Coupe,2015,164163,Electric,Manual,51351.449962338396
+Audi,Hatchback,2007,55494,Electric,Automatic,18390.124667877746
+Honda,SUV,2017,108864,Hybrid,Automatic,13771.920613942228
+Audi,Sedan,2021,154682,Diesel,Automatic,15666.963344828993
+Hyundai,Convertible,2014,137151,Electric,Manual,12067.991436290215
+Honda,Coupe,2016,100386,Petrol,Manual,11493.661127876441
+Bentley,SUV,2019,182823,Electric,Manual,50207.67355770941
+Hyundai,Coupe,2014,91126,Electric,Automatic,15740.814775568933
+Mercedes,SUV,2018,191504,Petrol,Manual,10788.695400667006
+Toyota,SUV,2017,167023,Diesel,Automatic,12794.03381808872
+Bentley,Sedan,2009,85863,Hybrid,Manual,60679.74416497416
+Bugatti,Coupe,2010,83291,Hybrid,Manual,112922.53488867669
+Aston Martin,Coupe,2006,130659,Hybrid,Manual,36451.38702791019
+Mercedes,Convertible,2021,195944,Petrol,Automatic,13989.904648038244
+Lamborghini,Convertible,2008,12235,Electric,Manual,106392.26831601888
+Bentley,Sedan,2018,87733,Diesel,Automatic,71876.38501580342
+Lamborghini,Sedan,2014,67712,Electric,Manual,102039.64674685226
+Honda,Hatchback,2007,157545,Hybrid,Manual,7454.859264649556
+Mercedes,Convertible,2007,130849,Electric,Automatic,20013.645281514167
+Toyota,SUV,2019,84823,Petrol,Manual,12727.884444358324
+Bugatti,Coupe,2010,109215,Petrol,Manual,86050.47239845118
+Land Rover,Sedan,2021,37230,Diesel,Manual,50092.88395506332
+Bugatti,Coupe,2016,89573,Diesel,Manual,123079.41157060428
+Hyundai,Coupe,2015,45644,Hybrid,Automatic,15791.661697578078
+Bugatti,Hatchback,2008,184736,Diesel,Automatic,51943.664645402954
+Porsche,Convertible,2010,50203,Electric,Manual,63643.25010704161
+Kia,Sedan,2005,71677,Petrol,Manual,9419.298997710901
+Land Rover,Coupe,2020,161497,Petrol,Automatic,25834.376914413762
+Audi,Sedan,2019,128246,Petrol,Manual,17054.69412818693
+Aston Martin,SUV,2021,89817,Diesel,Automatic,70643.29843644456
+BMW,Hatchback,2012,74806,Petrol,Manual,19440.91143364342
+Toyota,SUV,2016,47814,Petrol,Automatic,14200.939180910304
+Mercedes,Sedan,2014,75219,Petrol,Automatic,19992.659769965274
+Kia,Sedan,2019,185718,Hybrid,Automatic,6857.269486040963
+Toyota,Convertible,2013,175956,Hybrid,Automatic,8631.66561408599
+Mercedes,Coupe,2006,100345,Diesel,Manual,18690.711358521585
+Aston Martin,Coupe,2009,105088,Petrol,Manual,43502.22199431318
+Ford,SUV,2010,74322,Diesel,Automatic,12027.929846902853
+Ford,Hatchback,2011,26650,Petrol,Automatic,16348.120494233472
+Lamborghini,Coupe,2005,99242,Petrol,Automatic,50270.20198674737
+Toyota,Convertible,2011,145262,Petrol,Automatic,8379.525444777642
+Ford,SUV,2016,43196,Diesel,Manual,15684.906219089939
+Porsche,SUV,2020,175521,Diesel,Automatic,35451.18233920221
+Land Rover,Convertible,2020,175733,Petrol,Automatic,22121.196838530956
+Mercedes,Hatchback,2015,34709,Electric,Automatic,34133.89432804084
+Lamborghini,Convertible,2008,85428,Diesel,Automatic,66819.15072482837
+Bugatti,Hatchback,2017,14943,Hybrid,Automatic,185087.4547211731
+Mercedes,Convertible,2011,179312,Diesel,Automatic,11705.123787174209
+Lamborghini,Convertible,2008,181832,Petrol,Automatic,33316.199993829425
+Aston Martin,Sedan,2019,26042,Electric,Manual,103581.08360251169
+Toyota,SUV,2023,48894,Petrol,Automatic,19764.455693005017
+Aston Martin,Convertible,2013,142941,Hybrid,Automatic,43927.669259549446
+Land Rover,Convertible,2015,197150,Diesel,Automatic,15895.629153748127
+Land Rover,Coupe,2012,61759,Diesel,Manual,30674.658553482972
+Kia,SUV,2005,110973,Petrol,Manual,9843.520232994011
+Aston Martin,Coupe,2012,49306,Petrol,Manual,62164.42929536755
+Hyundai,SUV,2017,113369,Hybrid,Automatic,13418.453665371706
+Bugatti,Coupe,2008,191443,Electric,Automatic,55924.71608190789
+Bentley,Convertible,2012,156990,Hybrid,Automatic,44255.28272538988
+Aston Martin,Convertible,2007,33379,Electric,Manual,69169.00085230777
+Kia,Sedan,2013,125667,Diesel,Automatic,9385.424143462189
+Honda,Coupe,2006,139034,Electric,Manual,7009.21703182879
+Porsche,Hatchback,2006,149923,Electric,Manual,30802.173291695788
+Mercedes,Sedan,2017,122626,Diesel,Manual,19263.872404629634
+Land Rover,Coupe,2019,181819,Diesel,Manual,18354.925502124253
+Honda,Coupe,2016,130180,Diesel,Manual,13672.768985824894
+Kia,Sedan,2008,57349,Hybrid,Automatic,13447.013899108752
+Lamborghini,Convertible,2012,192428,Diesel,Automatic,36660.14783614145
+Bentley,Coupe,2013,150817,Petrol,Manual,43845.71569202357
+Bugatti,Convertible,2009,10730,Diesel,Automatic,135672.83988301054
+Bugatti,Sedan,2022,149993,Diesel,Automatic,101238.14153458038
+Bugatti,Convertible,2015,24023,Diesel,Manual,154487.74064980407
+Porsche,SUV,2019,181421,Electric,Manual,38398.769687655236
+Bentley,Hatchback,2013,131796,Hybrid,Automatic,54142.338738327526
+Porsche,Coupe,2021,86533,Diesel,Automatic,59259.84112118821
+Land Rover,Hatchback,2016,88286,Hybrid,Automatic,39181.54049264701
+Porsche,Convertible,2011,46979,Petrol,Automatic,51379.50932184317
+BMW,Coupe,2014,27837,Petrol,Manual,24656.722634568494
+Bentley,Convertible,2014,151069,Diesel,Automatic,44207.51421554906
+Hyundai,SUV,2017,109975,Petrol,Manual,10965.768100086007
+Bentley,Sedan,2023,181111,Hybrid,Manual,54887.21343580461
+Kia,Coupe,2015,25923,Electric,Automatic,18480.10094438216
+BMW,SUV,2017,13876,Diesel,Automatic,31815.340061812327
+Bugatti,SUV,2012,65973,Petrol,Automatic,113789.02452426915
+Kia,Coupe,2012,138959,Hybrid,Manual,10656.60113524197
+Kia,Convertible,2008,199795,Hybrid,Manual,7113.604183094379
+Land Rover,SUV,2019,47422,Petrol,Manual,41583.666636609
+Ferrari,Hatchback,2015,56413,Hybrid,Manual,112009.63326542957
+Audi,SUV,2015,107484,Hybrid,Automatic,18991.71513257634
+BMW,Convertible,2005,138913,Diesel,Manual,11047.447277530495
+Kia,Convertible,2021,33756,Hybrid,Manual,23209.483315373123
+Audi,Hatchback,2019,76576,Petrol,Automatic,19296.245254259415
+Audi,SUV,2010,123248,Diesel,Manual,11130.56556331081
+BMW,Convertible,2019,15304,Petrol,Manual,26978.28366420335
+Ferrari,Coupe,2013,35341,Electric,Automatic,124425.05964964136
+Honda,Sedan,2018,140830,Petrol,Manual,11967.594915797543
+Lamborghini,Sedan,2022,153082,Petrol,Manual,65624.43913860629
+Hyundai,Sedan,2021,132039,Diesel,Manual,10795.62773788994
+Lamborghini,SUV,2022,196830,Hybrid,Manual,52388.25670851025
+Bentley,Hatchback,2009,167730,Petrol,Automatic,31121.898547368248
+Bugatti,Convertible,2013,185074,Diesel,Manual,59145.59956889045
+Hyundai,Coupe,2015,137447,Electric,Automatic,12476.084458517318
+Bentley,Coupe,2005,104485,Diesel,Manual,45562.40109166261
+Kia,SUV,2022,27092,Diesel,Automatic,18770.40296335479
+Bugatti,Sedan,2010,136562,Hybrid,Automatic,88747.78668124622
+Mercedes,SUV,2006,8729,Petrol,Automatic,23031.589123179165
+BMW,Hatchback,2019,142046,Electric,Manual,23085.88093838333
+Hyundai,Hatchback,2018,123222,Diesel,Manual,10968.451696357622
+Hyundai,Convertible,2009,90216,Petrol,Manual,12106.263008448967
+Aston Martin,Convertible,2010,88860,Petrol,Automatic,51409.23395996366
+Kia,Hatchback,2010,101870,Diesel,Manual,9485.85369996597
+Honda,Hatchback,2022,26398,Petrol,Manual,20510.514062447874
+Audi,Hatchback,2018,39650,Diesel,Manual,24301.002246390402
+Bugatti,SUV,2014,157364,Diesel,Manual,75877.66135575874
+Kia,Hatchback,2018,108889,Diesel,Automatic,10646.943588100557
+Ford,Coupe,2017,8159,Electric,Automatic,22106.73352231906
+Ferrari,Sedan,2007,103162,Diesel,Manual,64187.61896847837
+Audi,Hatchback,2010,198838,Hybrid,Manual,7525.900290867972
+BMW,Sedan,2012,107834,Petrol,Manual,16723.4137518803
+Audi,SUV,2016,153137,Electric,Automatic,16892.91988679243
+Honda,Sedan,2017,26638,Petrol,Manual,17551.294579188434
+Land Rover,SUV,2015,6073,Electric,Automatic,54223.75394314605
+Aston Martin,Coupe,2016,182583,Hybrid,Automatic,36405.83701097053
+Audi,SUV,2005,34320,Electric,Manual,20256.93034008532
+BMW,SUV,2021,39924,Electric,Manual,34614.77529830368
+Honda,Convertible,2020,176806,Electric,Manual,11361.449834674226
+Lamborghini,Hatchback,2015,73116,Petrol,Automatic,82082.00420181025
+Hyundai,Hatchback,2017,176097,Diesel,Automatic,6044.399886093307
+Land Rover,Coupe,2022,7159,Petrol,Manual,52301.30929327281
+Aston Martin,Coupe,2015,53940,Diesel,Automatic,69837.7368019282
+Hyundai,Hatchback,2016,84436,Petrol,Manual,14200.438763466162
+Ferrari,Convertible,2010,19678,Hybrid,Manual,109470.91593809373
+Bentley,Hatchback,2013,197147,Hybrid,Automatic,32880.684139933524
+Land Rover,Convertible,2020,183276,Electric,Automatic,24997.851907634584
+Land Rover,Coupe,2008,148093,Hybrid,Automatic,19833.37682478161
+Lamborghini,Sedan,2007,142844,Electric,Automatic,56866.766375711726
+Lamborghini,Coupe,2020,72163,Diesel,Manual,100995.1793312259
+Bugatti,Coupe,2016,159536,Hybrid,Manual,89716.9334342866
+Porsche,SUV,2015,56137,Diesel,Manual,61935.935849956404
+Audi,SUV,2009,166304,Petrol,Automatic,10542.760091687675
+Land Rover,SUV,2022,66497,Diesel,Manual,43382.19106722215
+Hyundai,SUV,2023,105485,Petrol,Automatic,13217.790945105195
+BMW,Convertible,2010,187520,Diesel,Automatic,9262.523837734776
+Toyota,Hatchback,2022,110468,Diesel,Automatic,14324.372769239892
+Porsche,Sedan,2010,5901,Hybrid,Manual,65288.30371957497
+Toyota,Coupe,2008,92980,Diesel,Automatic,12288.754191596594
+Aston Martin,Convertible,2016,112594,Hybrid,Automatic,61205.67020634459
+Honda,Sedan,2023,7881,Hybrid,Automatic,25757.562145045897
+Hyundai,Convertible,2006,34863,Electric,Automatic,16443.507718548895
+Hyundai,Convertible,2021,141694,Electric,Automatic,12975.945190377795
+Porsche,Coupe,2015,137450,Petrol,Automatic,34902.85452833049
+Land Rover,Hatchback,2015,50201,Diesel,Automatic,39846.4198805944
+Ferrari,SUV,2020,64251,Petrol,Automatic,106782.61164414279
+Porsche,Hatchback,2006,77572,Diesel,Automatic,41995.06401628002
+Toyota,Coupe,2006,44255,Electric,Automatic,14042.196774102542
+Porsche,Coupe,2012,68212,Electric,Automatic,62922.68064322147
+Hyundai,Coupe,2017,55210,Diesel,Automatic,14196.599374683532
+Ferrari,Sedan,2014,130629,Diesel,Manual,69405.47529984351
+Audi,Hatchback,2012,27499,Electric,Manual,28356.409881863034
+Ford,Hatchback,2008,107552,Electric,Automatic,12440.856541940828
+Bugatti,Convertible,2019,187700,Petrol,Automatic,66675.49174954512
+Mercedes,Convertible,2005,66360,Electric,Automatic,18959.911340681665
+Lamborghini,Convertible,2015,140675,Diesel,Manual,62435.64127082764
+Porsche,Coupe,2011,132466,Petrol,Manual,36084.2797569934
+Aston Martin,Hatchback,2021,90473,Diesel,Manual,67160.3604637652
+Bentley,Coupe,2022,148704,Hybrid,Automatic,61564.832978541
+Honda,Sedan,2016,166679,Petrol,Automatic,10273.534617049367
+Ford,Convertible,2013,96873,Diesel,Automatic,11753.081456146101
+Bugatti,Coupe,2009,70756,Electric,Automatic,126337.88919389162
+Bugatti,Coupe,2014,183066,Hybrid,Manual,70382.1372202789
+Bugatti,Sedan,2008,199454,Diesel,Automatic,44086.821418068364
+Bugatti,SUV,2009,61344,Petrol,Manual,105441.12799710898
+Toyota,Hatchback,2014,189847,Diesel,Manual,6870.593993730477
+Aston Martin,SUV,2015,143421,Hybrid,Automatic,47735.065769879184
+Aston Martin,Convertible,2014,76154,Petrol,Manual,59507.40247578618
+Ferrari,Coupe,2012,32464,Hybrid,Manual,109304.41937981252
+Lamborghini,Sedan,2006,178696,Diesel,Manual,35525.070131652865
+Hyundai,Sedan,2012,126897,Electric,Manual,12718.340007399742
+Bugatti,Hatchback,2020,42344,Electric,Automatic,196946.81678823353
+Bentley,SUV,2009,88791,Diesel,Automatic,56532.19703154472
+Hyundai,Hatchback,2007,160371,Diesel,Manual,4970.435149738763
+Aston Martin,Coupe,2016,184047,Diesel,Automatic,32404.488681504557
+BMW,Hatchback,2017,137534,Petrol,Manual,14827.153154613448
+BMW,Sedan,2017,125209,Hybrid,Automatic,21346.120605403885
+Bentley,Sedan,2014,86441,Hybrid,Automatic,69266.53786999824
+Ferrari,Convertible,2008,95456,Hybrid,Automatic,78059.68323903838
+Aston Martin,Convertible,2013,86788,Diesel,Automatic,55830.56015082916
+Bentley,Coupe,2006,176653,Hybrid,Automatic,32671.88603123603
+Toyota,SUV,2023,19175,Diesel,Manual,24944.011882045597
+Porsche,Hatchback,2005,142263,Petrol,Automatic,26450.623932309776
+Bentley,Coupe,2011,88434,Electric,Manual,69931.26770778366
+Audi,Convertible,2021,89518,Diesel,Manual,24300.940044391784
+Hyundai,Hatchback,2007,71537,Diesel,Automatic,9714.174801418343
+Ford,Convertible,2007,120721,Electric,Manual,9358.678293418643
+Kia,Hatchback,2007,52645,Electric,Automatic,14940.878825285301
+Ferrari,SUV,2021,28283,Petrol,Manual,127219.1502293053
+Bentley,Coupe,2011,91971,Hybrid,Manual,65880.8324626743
+Aston Martin,Hatchback,2018,97759,Diesel,Automatic,61387.263362816746
+Honda,Sedan,2021,195195,Hybrid,Automatic,8004.4273909563835
+BMW,Sedan,2022,107780,Diesel,Automatic,23017.18720953585
+Audi,Hatchback,2017,166096,Petrol,Automatic,11566.060825868894
+Lamborghini,Hatchback,2022,185702,Electric,Manual,62433.92743304145
+Bugatti,Hatchback,2008,35734,Petrol,Automatic,113719.44189048382
+Kia,Sedan,2005,5515,Electric,Manual,17766.067600912542
+Land Rover,Sedan,2022,115782,Hybrid,Manual,37078.14235212227
+Ferrari,Hatchback,2005,71727,Hybrid,Manual,73867.97822057111
+Ford,Convertible,2017,114164,Petrol,Manual,11527.659195150272
+Kia,Convertible,2014,51216,Electric,Manual,18027.860084843884
+Bentley,SUV,2015,76833,Petrol,Manual,67168.9440427162
+Toyota,Coupe,2013,63755,Electric,Automatic,20501.951541707567
+BMW,Convertible,2013,32856,Electric,Manual,30618.56147741355
+Aston Martin,Sedan,2009,78870,Hybrid,Manual,54777.26179783513
+BMW,Convertible,2005,160234,Hybrid,Manual,10022.004474038838
+Lamborghini,SUV,2021,142080,Electric,Automatic,83395.05282003702
+Toyota,SUV,2006,12987,Electric,Automatic,19626.63021844528
+Bugatti,Coupe,2017,198604,Electric,Manual,69043.8875020929
+Aston Martin,Convertible,2013,101502,Hybrid,Automatic,55718.82070406654
+Hyundai,Sedan,2008,139404,Hybrid,Manual,7641.102860992243
+Mercedes,Sedan,2009,71323,Diesel,Automatic,20740.775104657227
+Audi,Hatchback,2015,175062,Electric,Manual,12860.749479441523
+BMW,Sedan,2023,14873,Diesel,Automatic,33781.446679428256
+Honda,Coupe,2007,172516,Electric,Automatic,7329.6232300909505
+BMW,Coupe,2016,171412,Hybrid,Automatic,14517.011373537374
+Kia,Sedan,2023,110219,Diesel,Manual,12042.223797095
+BMW,Sedan,2023,10033,Diesel,Manual,33491.26122792793
+Ferrari,Hatchback,2017,78324,Petrol,Manual,96024.32234819383
+BMW,Sedan,2011,20689,Electric,Automatic,29696.632405795517
+Mercedes,Hatchback,2019,114756,Hybrid,Automatic,24982.076057779275
+Mercedes,Hatchback,2011,5066,Petrol,Manual,26144.46169718282
+Bugatti,Sedan,2012,119159,Petrol,Automatic,87750.6420276359
+Ford,SUV,2009,181318,Electric,Manual,8119.93689914292
+Hyundai,SUV,2018,12533,Petrol,Manual,18733.2703155142
+Honda,Hatchback,2008,120828,Electric,Manual,12707.453992037581
+BMW,Sedan,2014,64658,Petrol,Manual,21094.491140270988
+BMW,SUV,2019,43498,Electric,Automatic,35045.08691441749
+Audi,Sedan,2022,114028,Hybrid,Automatic,18639.631456755564
+Aston Martin,Sedan,2017,16772,Electric,Automatic,101941.01611458769
+Mercedes,Sedan,2012,94385,Electric,Manual,23046.4890648843
+Honda,Convertible,2013,185108,Diesel,Automatic,8033.802069452547
+Bugatti,Sedan,2020,194603,Hybrid,Manual,73225.4964114562
+Lamborghini,Convertible,2023,17940,Hybrid,Manual,144765.77620488335
+Ford,Hatchback,2020,123027,Hybrid,Manual,14525.817646975001
+Hyundai,SUV,2011,21932,Petrol,Manual,11669.178635018201
+Toyota,SUV,2018,192899,Diesel,Manual,7540.15985766594
+Hyundai,SUV,2018,197503,Hybrid,Manual,6064.792283343773
+Ferrari,SUV,2008,29648,Petrol,Automatic,86033.8095925598
+Kia,SUV,2019,37966,Petrol,Automatic,17700.02516939591
+Ferrari,SUV,2007,163849,Petrol,Automatic,41172.50987181826
+BMW,SUV,2009,168639,Diesel,Automatic,11138.379521118917
+Land Rover,Hatchback,2005,153246,Petrol,Manual,16444.81205734063
+Ford,Sedan,2007,47598,Diesel,Manual,11355.85462380932
+Kia,Coupe,2019,195271,Electric,Automatic,7443.108946921347
+Honda,Convertible,2012,149870,Petrol,Automatic,10725.502153300316
+Toyota,Coupe,2008,153630,Hybrid,Automatic,8897.309040333139
+Mercedes,Coupe,2006,66084,Petrol,Automatic,18096.88378969781
+Ford,Sedan,2014,180309,Electric,Automatic,9542.448678538834
+Ford,Sedan,2008,136250,Electric,Automatic,8106.618590883034
+Ferrari,Sedan,2007,22118,Petrol,Automatic,84390.765785742
+Land Rover,SUV,2006,27616,Electric,Automatic,37955.89656531003
+BMW,Hatchback,2021,136870,Diesel,Manual,15626.351669914535
+Bentley,SUV,2017,12601,Diesel,Manual,95386.92057444237
+Bugatti,Hatchback,2009,30363,Petrol,Manual,117558.06379141082
+Ferrari,Hatchback,2013,7795,Diesel,Manual,117378.93921296498
+Ford,Coupe,2010,102462,Diesel,Automatic,11186.225179732426
+Porsche,Coupe,2009,181336,Hybrid,Manual,28284.54064608602
+Audi,Hatchback,2014,107892,Petrol,Automatic,16074.542889669969
+Toyota,Hatchback,2012,77833,Electric,Manual,16891.591810849466
+Bugatti,SUV,2011,8084,Petrol,Automatic,137093.42492138065
+Ferrari,SUV,2011,100865,Diesel,Automatic,73323.61590066737
+Toyota,Coupe,2010,5731,Hybrid,Manual,23448.738508583978
+Audi,Sedan,2007,137201,Petrol,Manual,12067.819583689832
+Lamborghini,Hatchback,2023,164094,Petrol,Automatic,59470.07828109482
+Audi,SUV,2019,6605,Diesel,Automatic,33709.21630374327
+Land Rover,Coupe,2008,82506,Diesel,Automatic,26187.79089749659
+Audi,SUV,2016,49130,Petrol,Manual,22789.088400265286
+Toyota,Hatchback,2010,165337,Diesel,Manual,9489.1760578078
+Hyundai,Hatchback,2023,168402,Diesel,Automatic,7312.88290939125
+Toyota,Convertible,2008,73469,Diesel,Manual,11444.745797526353
+Bentley,Sedan,2019,151259,Diesel,Automatic,54680.33823685604
+BMW,Convertible,2013,161863,Diesel,Manual,12426.615804995405
+Kia,Coupe,2009,95436,Hybrid,Manual,12591.51089514131
+Hyundai,SUV,2017,117341,Diesel,Manual,10809.048439030481
+Mercedes,Coupe,2022,175939,Electric,Manual,18615.43379176974
+Kia,Hatchback,2009,136965,Petrol,Manual,10313.629524114749
+BMW,Convertible,2020,104694,Hybrid,Automatic,24717.967563447037
+Ferrari,Convertible,2023,24773,Hybrid,Automatic,155701.57354960355
+Bugatti,Convertible,2018,9239,Diesel,Manual,175757.64280879573
+Bentley,Coupe,2020,25863,Petrol,Automatic,92867.04091138019
+Bentley,Hatchback,2019,56415,Electric,Automatic,104460.34204610562
+Mercedes,SUV,2008,73968,Diesel,Manual,20134.935462958383
+Hyundai,SUV,2011,65430,Petrol,Automatic,10020.732101889613
+Land Rover,Coupe,2020,6515,Diesel,Manual,51784.127835306055
+Aston Martin,Convertible,2012,102206,Diesel,Automatic,50535.03929229099
+Lamborghini,Sedan,2021,150677,Diesel,Automatic,67818.81215435243
+Audi,Coupe,2020,61240,Diesel,Automatic,23925.683321287946
+Hyundai,Coupe,2014,10586,Diesel,Automatic,18374.837617474135
+Bugatti,Hatchback,2014,125419,Diesel,Automatic,94970.05508407095
+Lamborghini,SUV,2006,127374,Diesel,Automatic,49931.19077637811
+Bentley,Coupe,2013,36186,Electric,Automatic,92846.27426382853
+Toyota,Coupe,2021,31928,Hybrid,Manual,23078.62469349416
+Bugatti,Convertible,2015,127990,Electric,Manual,119576.98666390034
+BMW,Convertible,2014,92029,Diesel,Manual,22498.959128640025
+Mercedes,Sedan,2021,25711,Diesel,Manual,33633.02525567563
+BMW,Hatchback,2008,59962,Electric,Automatic,24882.280966090413
+Aston Martin,Sedan,2020,25039,Electric,Automatic,107404.13027139365
+Bugatti,Convertible,2019,41561,Hybrid,Automatic,176454.7130564263
+Honda,SUV,2009,6577,Electric,Manual,18313.728957896798
+Honda,Convertible,2010,112792,Hybrid,Manual,12740.956538026978
+Ferrari,Hatchback,2021,164422,Diesel,Manual,67094.46695716924
+Hyundai,Convertible,2005,169870,Petrol,Automatic,4650.991825491919
+Bentley,Hatchback,2023,15785,Petrol,Manual,105573.48456562312
+Bentley,Hatchback,2008,77227,Petrol,Automatic,51168.13181161058
+Audi,Hatchback,2021,123680,Petrol,Manual,18028.428691778685
+Audi,Hatchback,2013,66957,Diesel,Automatic,18136.703919655865
+Audi,Hatchback,2006,70431,Petrol,Manual,12933.934164712406
+Toyota,SUV,2012,153369,Electric,Automatic,10201.11361552139
+Kia,Sedan,2019,76894,Electric,Manual,18295.244274515982
+Ford,Coupe,2011,199844,Petrol,Manual,4296.414046673054
+Kia,Sedan,2010,155653,Electric,Automatic,7006.873488074429
+BMW,Hatchback,2005,60192,Hybrid,Automatic,19181.08980401542
+Kia,SUV,2019,6462,Diesel,Manual,21700.689966661554
+Toyota,Convertible,2011,133848,Petrol,Automatic,10744.628451303019
+Ferrari,SUV,2021,151583,Petrol,Manual,72072.80388689046
+BMW,Hatchback,2006,81106,Diesel,Automatic,18049.250790403883
+Kia,SUV,2013,53665,Electric,Manual,15852.129881235096
+Toyota,SUV,2013,180486,Diesel,Automatic,8836.163729046164
+Ford,Hatchback,2017,86010,Diesel,Manual,14114.287809667265
+Kia,SUV,2010,77573,Electric,Manual,15205.682071797088
+Toyota,Coupe,2010,112803,Diesel,Manual,11094.102664104645
+Aston Martin,Coupe,2007,124682,Electric,Automatic,44259.3808361861
+Audi,SUV,2021,18386,Electric,Manual,38084.17179352538
+Aston Martin,Convertible,2021,129069,Diesel,Automatic,56542.061326085066
+Bentley,Hatchback,2016,59460,Hybrid,Automatic,84733.16149303615
+Audi,Coupe,2020,142293,Electric,Automatic,18933.744149889262
+Bentley,Convertible,2019,159546,Diesel,Manual,48294.47303334228
+Porsche,SUV,2017,120375,Electric,Automatic,54324.828850935424
+Mercedes,Convertible,2005,117660,Hybrid,Automatic,14326.776986634677
+Aston Martin,Sedan,2021,157117,Hybrid,Automatic,52111.71822059681
+Mercedes,Coupe,2007,96319,Petrol,Manual,15769.343955279272
+Mercedes,SUV,2019,121582,Electric,Automatic,24392.561795426758
+Ford,Hatchback,2008,140994,Electric,Automatic,11859.944083195835
+Audi,SUV,2008,158778,Diesel,Automatic,7265.011389180544
+Porsche,Hatchback,2022,47771,Electric,Automatic,89445.59507273357
+Bentley,SUV,2021,57335,Petrol,Manual,84852.07686777363
+Toyota,Convertible,2023,57949,Hybrid,Manual,21442.75275530528
+BMW,Convertible,2015,100558,Hybrid,Automatic,22046.529118681578
+Toyota,Convertible,2007,151312,Petrol,Automatic,7298.072081458269
+BMW,Sedan,2012,107272,Electric,Automatic,22592.72475932084
+Aston Martin,Hatchback,2018,7716,Electric,Automatic,107927.3010636172
+Honda,Convertible,2005,152646,Petrol,Manual,9508.545354560978
+Toyota,Sedan,2018,180138,Diesel,Manual,8384.535104229011
+Kia,Hatchback,2006,197898,Hybrid,Manual,7059.030974621273
+Kia,SUV,2008,156285,Petrol,Manual,4750.010147976869
+Hyundai,Sedan,2023,76916,Petrol,Automatic,15326.113631086631
+Audi,Coupe,2010,55906,Electric,Automatic,22149.32782104859
+BMW,Sedan,2005,5463,Hybrid,Manual,23583.017119364118
+BMW,Sedan,2021,168045,Electric,Manual,19045.534497365326
+Bugatti,Hatchback,2012,79694,Petrol,Automatic,105805.90901015805
+Ferrari,SUV,2023,156723,Diesel,Automatic,74918.22026097662
+Audi,Coupe,2005,73694,Hybrid,Automatic,15610.14537573416
+Ford,Convertible,2009,25008,Petrol,Automatic,12411.657240072458
+Hyundai,Convertible,2020,75474,Petrol,Automatic,14486.707556786509
+Ford,Sedan,2010,43185,Diesel,Manual,11652.743757956223
+Aston Martin,Hatchback,2012,92924,Petrol,Manual,51757.84272498316
+Aston Martin,Hatchback,2017,39980,Petrol,Automatic,73034.19278433741
+Ford,Convertible,2020,27504,Hybrid,Automatic,21531.06476730294
+Ford,Coupe,2007,59970,Hybrid,Manual,12701.253859370243
+Porsche,SUV,2023,21766,Hybrid,Automatic,94593.55253003768
+Audi,Coupe,2016,121944,Electric,Manual,22277.566453244734
+Ford,SUV,2020,98922,Diesel,Manual,16503.757640098782
+Kia,Convertible,2015,147767,Hybrid,Manual,9836.087383611743
+Ferrari,SUV,2014,153868,Electric,Manual,69872.78983126511
+Ferrari,Hatchback,2008,178615,Electric,Automatic,48918.46283567413
+Mercedes,Sedan,2016,150631,Diesel,Automatic,16603.45263109077
+Honda,Sedan,2006,169211,Diesel,Manual,7679.892055839918
+Aston Martin,Convertible,2023,125494,Petrol,Automatic,57495.33491165037
+BMW,Hatchback,2009,13802,Electric,Automatic,26347.391705715618
+Bugatti,Coupe,2012,176277,Hybrid,Automatic,68877.67039448967
+Land Rover,Hatchback,2011,39159,Diesel,Automatic,34639.507603126614
+BMW,Sedan,2018,16516,Electric,Manual,37003.81669560874
+Honda,Sedan,2007,55492,Hybrid,Automatic,14642.982619859953
+Bugatti,Hatchback,2022,34086,Electric,Manual,215474.9974321213
+Porsche,Hatchback,2020,118758,Diesel,Manual,51199.31378200853
+Audi,Sedan,2023,35480,Petrol,Automatic,25005.869935347033
+Toyota,Coupe,2023,188163,Electric,Manual,8952.788882587785
+Audi,Convertible,2022,133023,Hybrid,Automatic,19846.995792990532
+BMW,Convertible,2020,115195,Diesel,Automatic,20845.27688069959
+BMW,Hatchback,2012,183838,Petrol,Manual,11768.207820729469
+Bugatti,Convertible,2005,43737,Hybrid,Automatic,112872.41272199254
+Bugatti,Sedan,2021,14265,Hybrid,Manual,204722.45200371055
+Aston Martin,Sedan,2016,119165,Hybrid,Manual,58281.77521166605
+Porsche,Hatchback,2015,124501,Electric,Automatic,51570.82846070363
+Aston Martin,Hatchback,2009,75990,Diesel,Automatic,51367.23782169894
+Honda,Hatchback,2016,20386,Hybrid,Automatic,18616.258248044836
+Ford,Coupe,2021,109718,Electric,Manual,16979.15443216685
+Audi,Convertible,2010,42425,Diesel,Automatic,20434.076866469193
+Bugatti,Hatchback,2005,126635,Diesel,Manual,67851.78054384093
+Bentley,SUV,2009,179326,Electric,Manual,38911.633482309415
+Honda,SUV,2018,58634,Electric,Automatic,21894.145437976476
+Kia,Sedan,2009,183734,Hybrid,Automatic,6378.474053589464
+Porsche,Convertible,2005,91988,Diesel,Automatic,36419.68428691307
+BMW,Hatchback,2022,111337,Petrol,Manual,22496.48697999637
+Aston Martin,SUV,2020,146215,Electric,Automatic,59604.73555317156
+Honda,Convertible,2013,151653,Diesel,Manual,8247.973726577458
+Land Rover,Sedan,2023,72443,Diesel,Automatic,42757.311974599776
+Audi,Coupe,2009,34424,Hybrid,Automatic,22862.147542904117
+Bugatti,Convertible,2006,93844,Petrol,Manual,78424.3698135019
+BMW,Convertible,2019,46984,Hybrid,Manual,28994.992846815567
+Toyota,Coupe,2011,46505,Petrol,Automatic,15954.061999508462
+Land Rover,Convertible,2008,107478,Petrol,Automatic,24346.09128632417
+Porsche,Sedan,2005,67699,Electric,Automatic,50314.783110402015
+Honda,Sedan,2017,163029,Diesel,Automatic,10969.001268371672
+Hyundai,Coupe,2011,161536,Diesel,Automatic,7491.668594007161
+BMW,Hatchback,2019,119012,Diesel,Manual,18220.534485468466
+Audi,SUV,2018,159721,Petrol,Manual,12871.651863140147
+Mercedes,Hatchback,2023,178137,Diesel,Manual,12730.423424071221
+Bentley,Convertible,2022,39758,Electric,Manual,119996.75532931613
+Lamborghini,SUV,2014,141668,Petrol,Automatic,55029.690396288526
+Land Rover,Coupe,2013,21374,Petrol,Manual,37633.6517999652
+Ford,Coupe,2012,123686,Petrol,Manual,11235.830658960866
+Lamborghini,SUV,2014,8775,Petrol,Manual,101050.30206433567
+Audi,Sedan,2021,32388,Electric,Automatic,32448.823103961848
+Kia,SUV,2006,128800,Diesel,Manual,7968.997015737702
+Aston Martin,Convertible,2010,26029,Electric,Automatic,79684.21862260121
+Kia,Sedan,2009,88981,Diesel,Manual,10295.68550723876
+Mercedes,Coupe,2013,58639,Electric,Automatic,28615.06213059614
+Land Rover,SUV,2009,119010,Hybrid,Manual,27306.323330841667
+Ford,Hatchback,2022,150717,Hybrid,Automatic,13368.851947590978
+Hyundai,Hatchback,2013,36105,Hybrid,Manual,17036.71535179132
+Mercedes,Convertible,2021,149740,Hybrid,Automatic,21493.64773919062
+Land Rover,Hatchback,2021,152032,Petrol,Automatic,24907.87042796708
+Ferrari,SUV,2016,131519,Petrol,Manual,72404.35089621453
+Lamborghini,SUV,2011,147429,Electric,Automatic,58970.75592250127
+Mercedes,Hatchback,2007,107739,Electric,Automatic,20874.650736178173
+Lamborghini,SUV,2014,56796,Hybrid,Manual,101407.28687811468
+BMW,Convertible,2006,20804,Diesel,Manual,20697.90117732628
+Kia,Sedan,2007,132732,Hybrid,Automatic,8565.404756403172
+BMW,Convertible,2020,150698,Electric,Manual,19832.85885429434
+Bentley,Convertible,2006,164204,Hybrid,Manual,36609.05578194512
+Ferrari,SUV,2014,12951,Electric,Manual,140479.39368900016
+Ford,Sedan,2010,142521,Hybrid,Automatic,8262.42549071537
+Hyundai,SUV,2015,24065,Diesel,Automatic,17771.106827982523
+Porsche,Coupe,2011,106503,Hybrid,Automatic,48564.88325108979
+Lamborghini,SUV,2019,110072,Diesel,Automatic,78588.35831538186
+Hyundai,SUV,2010,145202,Diesel,Automatic,11430.335746155479
+Lamborghini,SUV,2013,94360,Electric,Automatic,88021.68705370554
+Audi,Sedan,2016,67287,Diesel,Automatic,20341.48938522697
+Mercedes,SUV,2023,187774,Petrol,Manual,11885.96172076108
+Bentley,Sedan,2007,173065,Petrol,Automatic,29304.21832869694
+Kia,Hatchback,2019,167947,Petrol,Automatic,6397.78077754705
+Porsche,Coupe,2006,142126,Electric,Manual,32742.291504223667
+Bugatti,Sedan,2006,112357,Petrol,Manual,73123.68852862458
+Lamborghini,Hatchback,2007,184589,Electric,Manual,41340.163912791504
+Hyundai,Sedan,2010,34670,Electric,Automatic,16590.47639845127
+Bentley,Sedan,2019,54112,Petrol,Manual,83853.14951911513
+Toyota,Coupe,2014,93388,Diesel,Automatic,15876.839159792367
+Porsche,Convertible,2013,94156,Hybrid,Automatic,53841.87737114642
+Toyota,Convertible,2005,164379,Electric,Automatic,7744.834243401411
+BMW,Sedan,2020,52922,Petrol,Manual,23527.326533005118
+Kia,SUV,2010,199152,Electric,Manual,3376.9260025440085
+Aston Martin,Hatchback,2013,98348,Diesel,Automatic,54762.722814164714
+Aston Martin,SUV,2008,84335,Diesel,Automatic,49574.591707561056
+Bugatti,SUV,2006,31312,Petrol,Automatic,105260.44090633393
+Audi,Sedan,2008,71985,Electric,Manual,17758.286023053843
+Hyundai,Sedan,2005,135744,Hybrid,Automatic,6108.241465246363
+Land Rover,Sedan,2023,193680,Hybrid,Manual,22389.359853299295
+Bugatti,Sedan,2014,105963,Electric,Automatic,126932.19509978237
+Mercedes,Convertible,2019,176349,Electric,Manual,18924.397309690503
+Mercedes,Sedan,2023,36551,Electric,Automatic,40106.37351418876
+Hyundai,Convertible,2020,94813,Petrol,Manual,12889.026157247537
+Land Rover,Convertible,2008,192669,Diesel,Manual,14911.161158949659
+Ford,Sedan,2006,106025,Hybrid,Manual,6798.190647918549
+Audi,Coupe,2017,129342,Petrol,Manual,16072.614040375538
+Bentley,Hatchback,2005,181284,Electric,Manual,31551.976832052093
+Lamborghini,SUV,2021,14637,Electric,Manual,155507.5952684306
+Land Rover,Convertible,2017,48258,Diesel,Automatic,41752.507504292014
+Aston Martin,Hatchback,2008,171765,Electric,Automatic,33425.10353341551
+Porsche,Coupe,2011,145896,Petrol,Automatic,31007.537315281526
+Ford,SUV,2021,134553,Petrol,Automatic,8146.526031678479
+Lamborghini,SUV,2013,31950,Diesel,Manual,98427.13724739272
+Lamborghini,Convertible,2008,159560,Petrol,Automatic,41452.404730096954
+Ford,Sedan,2023,132870,Hybrid,Manual,16327.21673317757
+BMW,Coupe,2005,5215,Petrol,Manual,19004.102445759177
+Toyota,Convertible,2014,110603,Petrol,Manual,13606.54959647204
+Lamborghini,Coupe,2008,16523,Petrol,Automatic,81340.48113165381
+Ford,Sedan,2013,73689,Hybrid,Manual,10729.976043211554
+Land Rover,Sedan,2017,28834,Electric,Automatic,52833.21884944835
+Ford,Convertible,2018,39474,Petrol,Automatic,16078.95684742046
+Ferrari,Sedan,2014,48066,Diesel,Automatic,101212.83986132291
+Bugatti,Hatchback,2010,15400,Hybrid,Automatic,151615.95809022992
+Honda,SUV,2020,130211,Diesel,Automatic,14716.334010315339
+BMW,Convertible,2010,15345,Petrol,Manual,22873.600919048793
+Kia,Coupe,2021,38896,Diesel,Manual,17925.17019557275
+Honda,Hatchback,2014,33899,Petrol,Automatic,16424.680930853785
+Bugatti,Convertible,2022,33229,Hybrid,Manual,196217.73383414804
+Bugatti,Sedan,2022,10583,Diesel,Automatic,195332.11792264265
+Bugatti,Sedan,2007,140969,Diesel,Manual,66392.33402075784
+Honda,Sedan,2019,76537,Petrol,Manual,14121.06069235471
+Hyundai,Sedan,2019,140639,Petrol,Manual,8850.460858039798
+Toyota,Coupe,2008,79807,Electric,Manual,15609.002746472297
+Ford,Hatchback,2013,134648,Petrol,Manual,8877.078574435134
+Porsche,SUV,2023,117652,Petrol,Manual,54182.99619205461
+Toyota,Coupe,2021,149401,Electric,Manual,16023.906234567765
+Aston Martin,Coupe,2015,76792,Petrol,Manual,58171.688236656475
+Land Rover,SUV,2013,136300,Petrol,Manual,23530.976685597932
+Audi,SUV,2014,42052,Electric,Manual,26750.81329777197
+Hyundai,Sedan,2022,193841,Hybrid,Manual,9047.498602535947
+Kia,Coupe,2017,51032,Hybrid,Manual,18503.754165389462
+Toyota,Convertible,2012,38686,Petrol,Manual,17559.963102719074
+Porsche,SUV,2011,81981,Petrol,Automatic,45247.649204756875
+Mercedes,SUV,2021,103802,Electric,Manual,31359.010329720324
+Bugatti,Hatchback,2019,199333,Electric,Manual,76041.4211340919
+Lamborghini,Convertible,2019,138881,Hybrid,Manual,76234.63433918646
+Aston Martin,Convertible,2005,177857,Diesel,Manual,23974.828418510093
+Audi,SUV,2018,172619,Petrol,Manual,11009.017129717447
+BMW,Sedan,2009,47818,Diesel,Manual,21107.00398909256
+Kia,Hatchback,2015,105422,Diesel,Automatic,11728.527455469975
+Land Rover,Convertible,2020,76927,Electric,Automatic,47504.25600095159
+Audi,SUV,2006,84465,Petrol,Automatic,14562.776441334438
+Bugatti,Convertible,2012,118221,Petrol,Manual,88802.20781721458
+Lamborghini,Hatchback,2015,42333,Electric,Manual,122062.09711039177
+Hyundai,Hatchback,2022,131457,Diesel,Manual,11242.022873732793
+Lamborghini,Coupe,2007,21576,Electric,Automatic,99878.75361617957
+Honda,SUV,2005,124875,Hybrid,Manual,8808.74142622689
+Lamborghini,Hatchback,2015,44405,Petrol,Manual,89791.66307963713
+Honda,Coupe,2020,99000,Hybrid,Automatic,16513.390765697335
+Aston Martin,Coupe,2022,36601,Electric,Automatic,104797.73121612219
+Hyundai,Convertible,2020,72946,Petrol,Manual,14567.45471173938
+Land Rover,Convertible,2014,57116,Hybrid,Manual,39929.38725800243
+Bentley,Coupe,2022,109186,Hybrid,Manual,79918.49803190901
+Bugatti,Convertible,2010,67894,Diesel,Manual,110615.61093702573
+Honda,Hatchback,2023,170707,Petrol,Automatic,9427.436821394589
+BMW,Sedan,2008,12465,Hybrid,Manual,25848.058879214932
+Lamborghini,Hatchback,2017,61754,Hybrid,Manual,105449.14640577833
+Lamborghini,Coupe,2018,97850,Diesel,Automatic,81741.02051393606
+BMW,Coupe,2007,114765,Hybrid,Manual,15639.689635389728
+Land Rover,Hatchback,2014,97691,Hybrid,Manual,34898.24216135236
+Mercedes,Convertible,2010,43871,Hybrid,Automatic,26390.541713470335
+Aston Martin,Convertible,2005,198946,Diesel,Automatic,20474.026293295454
+Ford,Coupe,2018,34511,Hybrid,Manual,21851.360375023167
+Bentley,SUV,2012,85960,Hybrid,Automatic,69430.89785874738
+Kia,Convertible,2023,184893,Petrol,Automatic,7497.233823406408
+Porsche,Hatchback,2018,70776,Petrol,Manual,58296.1873925056
+Honda,Convertible,2014,49462,Diesel,Automatic,16620.44513395466
+BMW,Hatchback,2021,197454,Electric,Manual,13996.611016886145
+Porsche,Coupe,2013,37574,Petrol,Manual,59290.75705631082
+Hyundai,Convertible,2010,107072,Diesel,Manual,9611.117349904842
+Land Rover,Hatchback,2015,177982,Hybrid,Manual,19919.430863492507
+Honda,Coupe,2011,161258,Hybrid,Automatic,5101.782293937269
+Ford,SUV,2021,158885,Diesel,Manual,9216.831176439433
+Porsche,Hatchback,2005,83282,Hybrid,Manual,39745.08813679485
+Hyundai,SUV,2009,114779,Hybrid,Manual,9983.940603100347
+Audi,SUV,2013,23557,Electric,Manual,26582.03740430587
+Bugatti,Sedan,2022,164132,Hybrid,Automatic,101346.65271250338
+Lamborghini,Convertible,2006,194938,Petrol,Automatic,30208.001812321058
+Audi,Hatchback,2015,77104,Hybrid,Automatic,22265.15446211782
+Honda,SUV,2010,142152,Diesel,Manual,7521.309425604387
+Ford,Sedan,2012,149926,Electric,Automatic,10802.715444272302
+Bentley,Coupe,2008,127013,Hybrid,Automatic,50792.20898713204
+Porsche,Hatchback,2022,163097,Diesel,Manual,42623.20294398684
+Aston Martin,SUV,2015,189054,Petrol,Automatic,27402.51796014387
+Bugatti,Convertible,2009,46081,Hybrid,Manual,127435.48576479765
+Honda,Sedan,2019,140440,Electric,Automatic,11638.770540300078
+Land Rover,SUV,2022,124181,Hybrid,Automatic,34035.01713937452
+BMW,Convertible,2006,32094,Diesel,Automatic,19880.945503152947
+Aston Martin,SUV,2015,182112,Electric,Automatic,38775.32658724511
+Aston Martin,Hatchback,2017,71766,Hybrid,Manual,73054.98534617308
+Aston Martin,Hatchback,2008,88053,Petrol,Manual,46660.98625127469
+Toyota,Hatchback,2011,160063,Electric,Automatic,11206.45247863144
+Honda,Sedan,2015,6301,Petrol,Manual,15997.38038426928
+Bugatti,Hatchback,2008,164682,Diesel,Automatic,62095.051011314456
+Lamborghini,Convertible,2019,86463,Hybrid,Automatic,101527.16238369307
+Lamborghini,SUV,2005,170750,Petrol,Automatic,34558.95738704556
+Honda,Coupe,2007,29466,Diesel,Automatic,13022.68316410415
+Hyundai,Convertible,2018,176947,Hybrid,Automatic,8463.189910307667
+Toyota,Convertible,2010,31081,Diesel,Automatic,13176.057707704324
+BMW,Hatchback,2022,29354,Petrol,Manual,31537.051128801937
+Aston Martin,Sedan,2005,98297,Diesel,Manual,38842.20948304803
+Aston Martin,SUV,2010,23300,Electric,Automatic,78383.65645335909
+Honda,Sedan,2010,69384,Hybrid,Manual,13133.411258460425
+Hyundai,SUV,2020,100027,Diesel,Automatic,16298.765675355728
+Lamborghini,SUV,2009,126684,Petrol,Manual,51520.35770285657
+Lamborghini,Sedan,2021,65892,Hybrid,Manual,117554.36921031559
+Ford,Convertible,2014,40525,Electric,Manual,19019.855842675825
+Honda,SUV,2022,162604,Hybrid,Automatic,10816.956309846784
+Toyota,Sedan,2011,11464,Electric,Manual,19951.478320080452
+Mercedes,SUV,2007,21562,Hybrid,Automatic,23865.541668774018
+Toyota,Coupe,2017,112392,Diesel,Automatic,13771.29988983619
+Land Rover,Convertible,2019,60514,Diesel,Automatic,41998.403259582265
+Lamborghini,Hatchback,2023,118428,Petrol,Manual,80882.89068076438
+Lamborghini,SUV,2007,117564,Electric,Manual,64257.57278732952
+Audi,Coupe,2008,113047,Petrol,Manual,11607.936762646894
+Lamborghini,Hatchback,2009,37634,Diesel,Automatic,81903.69078780967
+BMW,Hatchback,2005,5060,Electric,Automatic,22858.423470371607
+Kia,SUV,2008,14269,Petrol,Manual,14402.799196909404
+Honda,Sedan,2016,199215,Petrol,Automatic,5755.750673068692
+Porsche,SUV,2014,28065,Petrol,Manual,60824.08965066635
+Toyota,Coupe,2017,7895,Petrol,Manual,19535.062625528724
+Kia,Hatchback,2018,85859,Petrol,Manual,12666.548735108565
+Hyundai,SUV,2009,148424,Electric,Manual,9523.847421485152
+Mercedes,Sedan,2008,185809,Petrol,Automatic,8382.120568245567
+BMW,SUV,2018,109127,Electric,Manual,24641.774471145854
+Bugatti,Convertible,2014,101426,Petrol,Manual,104750.35593424646
+Ferrari,Sedan,2021,168088,Diesel,Manual,63671.2079757192
+Toyota,Coupe,2014,197376,Diesel,Manual,6319.229595014686
+Kia,Hatchback,2011,16962,Petrol,Manual,15131.887874117712
+Bugatti,SUV,2020,38302,Hybrid,Manual,186481.33625077287
+Mercedes,Sedan,2005,90382,Diesel,Manual,13857.884583185698
+Audi,Convertible,2021,9011,Electric,Automatic,34672.10684272825
+Bugatti,Sedan,2013,134716,Petrol,Automatic,82905.54487369157
+BMW,Convertible,2010,24782,Electric,Automatic,27586.15905454229
+BMW,Coupe,2023,125654,Hybrid,Automatic,24140.638184249154
+Porsche,Hatchback,2017,175797,Petrol,Manual,31381.48866993152
+Audi,Coupe,2007,14196,Diesel,Automatic,20012.49596118859
+Ferrari,SUV,2011,48459,Electric,Automatic,113861.72468005019
+Honda,Sedan,2013,92245,Diesel,Automatic,12004.712017721009
+Bugatti,Convertible,2009,83863,Diesel,Manual,100604.93918811515
+Audi,Convertible,2014,128206,Petrol,Automatic,12603.699276778521
+BMW,Sedan,2021,106010,Electric,Automatic,26660.869985737027
+BMW,Sedan,2016,37769,Hybrid,Manual,26884.47582218996
+Kia,SUV,2020,112529,Diesel,Automatic,11074.26267953555
+Lamborghini,Coupe,2007,29700,Petrol,Manual,78829.32275623489
+Ferrari,Convertible,2013,10269,Petrol,Automatic,106259.99584821665
+Bugatti,SUV,2019,126631,Hybrid,Manual,118675.50405687788
+Porsche,Coupe,2009,48880,Petrol,Automatic,49669.314684086996
+Porsche,SUV,2017,119003,Diesel,Automatic,50210.25637253414
+Bugatti,Convertible,2018,144392,Petrol,Automatic,90144.79336264907
+Land Rover,Sedan,2019,54589,Electric,Manual,50886.36330909404
+Aston Martin,Sedan,2020,40897,Electric,Automatic,99555.08007262163
+Mercedes,Coupe,2017,194637,Diesel,Manual,13281.144607026245
+Porsche,Hatchback,2021,167002,Electric,Manual,46452.06654785685
+Audi,Coupe,2012,193305,Hybrid,Manual,8902.094719810673
+Mercedes,Hatchback,2006,19380,Petrol,Manual,22467.20953714309
+Audi,SUV,2009,75934,Diesel,Automatic,16201.290326228262
+Hyundai,SUV,2010,60830,Hybrid,Automatic,11019.692819874
+BMW,Convertible,2016,10529,Petrol,Automatic,25326.75614784663
+Lamborghini,Hatchback,2022,99598,Hybrid,Manual,101542.694180363
+Kia,Convertible,2005,87987,Diesel,Automatic,9165.114848657082
+Porsche,Sedan,2021,54178,Diesel,Manual,71984.3579095731
+Lamborghini,Hatchback,2015,143009,Hybrid,Manual,67446.91311767166
+Lamborghini,Coupe,2014,126952,Petrol,Manual,61603.730817809505
+Lamborghini,Sedan,2023,44886,Electric,Automatic,146319.97213714852
+Aston Martin,Sedan,2018,54699,Electric,Automatic,89504.91165994642
+Mercedes,Coupe,2014,81396,Hybrid,Manual,22591.63975083008
+Audi,Sedan,2019,95678,Diesel,Automatic,18455.572317033664
+Bentley,Hatchback,2023,30279,Petrol,Automatic,101080.95721140849
+Hyundai,Convertible,2008,174178,Petrol,Manual,2321.8261528969088
+Toyota,Sedan,2006,115776,Diesel,Manual,9278.537016436247
+Lamborghini,Hatchback,2013,106444,Electric,Automatic,88785.68384063254
+Honda,SUV,2014,111300,Petrol,Manual,12269.369166465749
+Mercedes,Hatchback,2015,118793,Hybrid,Manual,20616.5942692817
+Porsche,Convertible,2018,121278,Electric,Automatic,54521.370050020225
+Ferrari,Hatchback,2011,176616,Hybrid,Automatic,52914.78865219983
+Porsche,Coupe,2019,108247,Electric,Manual,64639.0246060417
+Kia,Convertible,2023,13997,Diesel,Automatic,21934.014668507596
+Toyota,SUV,2019,111102,Hybrid,Manual,16206.608800534777
+Bentley,Coupe,2012,90711,Hybrid,Manual,67160.77357041207
+Honda,Hatchback,2015,121045,Diesel,Automatic,11677.57591209422
+Porsche,Convertible,2013,45860,Hybrid,Manual,63117.08263427351
+Bentley,SUV,2019,8225,Electric,Manual,124330.13239725723
+Toyota,Coupe,2005,115114,Petrol,Manual,8706.097015126685
+Lamborghini,SUV,2005,195542,Petrol,Automatic,28072.56844698818
+Honda,Hatchback,2023,118218,Diesel,Automatic,14669.90453916035
+Bentley,SUV,2007,105764,Electric,Automatic,57331.94667307026
+Kia,Sedan,2014,112041,Hybrid,Manual,11928.694124013376
+Audi,Coupe,2012,117224,Hybrid,Manual,16588.83474186569
+BMW,SUV,2019,68656,Petrol,Automatic,24044.61095321628
+Audi,Hatchback,2014,187952,Hybrid,Automatic,15336.852055694566
+Toyota,Hatchback,2005,197150,Petrol,Automatic,6088.985478972905
+Mercedes,SUV,2022,81290,Diesel,Manual,31436.546875349282
+BMW,Hatchback,2006,61633,Hybrid,Automatic,19076.275738987726
+Hyundai,Convertible,2023,31655,Electric,Manual,23075.63644595322
+Kia,Convertible,2017,126118,Hybrid,Automatic,10419.599992436786
+Hyundai,Convertible,2005,179673,Petrol,Manual,7263.049419933839
+Aston Martin,Sedan,2006,8114,Diesel,Manual,59354.51063927634
+Honda,SUV,2020,31502,Petrol,Automatic,22099.896736080034
+Bugatti,Sedan,2019,54768,Hybrid,Manual,166802.96230384454
+BMW,Hatchback,2017,53128,Petrol,Automatic,25627.13204294864
+Hyundai,Sedan,2020,156100,Petrol,Manual,6909.428774789532
+Porsche,Hatchback,2021,191637,Diesel,Manual,30437.24744761401
+Hyundai,Hatchback,2011,88123,Electric,Automatic,13432.223774169486
+Bentley,Coupe,2021,113255,Hybrid,Manual,74903.55897644478
+Audi,Convertible,2011,171405,Diesel,Automatic,10110.76709724906
+Bentley,Hatchback,2017,8174,Electric,Automatic,116366.85194163171
+Aston Martin,Coupe,2009,122769,Petrol,Automatic,40272.1127250451
+BMW,Convertible,2021,40398,Electric,Manual,32632.643836519892
+BMW,Hatchback,2007,172001,Petrol,Manual,8348.508587957902
+Aston Martin,Hatchback,2011,140393,Petrol,Manual,39485.36372165643
+Toyota,Sedan,2021,128549,Diesel,Automatic,14902.701884974893
+Bentley,Sedan,2011,191493,Petrol,Automatic,30666.709743190517
+Ford,Convertible,2005,77635,Diesel,Manual,11144.609032159027
+Porsche,Hatchback,2021,28760,Electric,Manual,91789.7833394853
+Ferrari,SUV,2021,147432,Electric,Automatic,91067.49295667937
+Audi,Sedan,2015,146385,Petrol,Manual,13430.305950139145
+BMW,Convertible,2007,135674,Diesel,Automatic,15825.137597689485
+Toyota,Hatchback,2019,141873,Petrol,Manual,12920.457573741616
+Bugatti,Hatchback,2015,19130,Diesel,Automatic,158072.2511115164
+Porsche,SUV,2020,150343,Diesel,Manual,42908.09639501196
+Bentley,Convertible,2013,152147,Diesel,Manual,44615.60931249994
+Audi,Hatchback,2005,112215,Electric,Automatic,15309.93169161911
+Bugatti,Sedan,2020,155056,Diesel,Automatic,92364.71994590461
+Bentley,SUV,2013,93095,Electric,Automatic,74544.15133053
+Hyundai,Convertible,2023,65942,Diesel,Manual,18532.339820409044
+Bugatti,SUV,2016,148933,Electric,Automatic,106008.00250354812
+Aston Martin,Sedan,2023,103970,Hybrid,Automatic,75586.42722940526
+Land Rover,Convertible,2013,87203,Electric,Manual,39339.844749228105
+Toyota,SUV,2011,197319,Electric,Automatic,9323.804584955888
+Audi,Coupe,2018,157049,Petrol,Automatic,14360.157731151154
+Lamborghini,Sedan,2023,186689,Diesel,Automatic,51880.61180050444
+Land Rover,Sedan,2023,193545,Hybrid,Manual,20440.512115756374
+Honda,Sedan,2006,93177,Petrol,Manual,9334.001785107974
+Honda,Coupe,2013,77902,Diesel,Manual,13995.675129071578
+Audi,Coupe,2017,97172,Hybrid,Automatic,23560.261256804893
+Bugatti,Hatchback,2019,151702,Hybrid,Manual,97622.1868713067
+Bentley,SUV,2007,25056,Hybrid,Automatic,71942.72180588536
+Toyota,Hatchback,2015,143454,Diesel,Automatic,10666.888628302744
+Ferrari,SUV,2018,60739,Hybrid,Automatic,118518.031157051
+Honda,Coupe,2012,86685,Hybrid,Manual,13069.346192444606
+Toyota,Coupe,2022,53639,Petrol,Manual,18910.86465617185
+Honda,Hatchback,2023,195910,Electric,Automatic,8786.244803888596
+Hyundai,Convertible,2020,182113,Diesel,Automatic,6857.679508876784
+Bentley,Hatchback,2006,5992,Electric,Manual,84602.29524554168
+Hyundai,SUV,2012,77394,Petrol,Manual,12425.755590242969
+Porsche,Hatchback,2010,72657,Electric,Manual,58436.351017113004
+Honda,Sedan,2016,32160,Hybrid,Automatic,20101.09746381307
+Lamborghini,SUV,2019,50156,Hybrid,Manual,119418.04141900766
+Lamborghini,SUV,2012,187447,Diesel,Manual,40890.35347695918
+Hyundai,Convertible,2008,91442,Diesel,Manual,10825.167671660542
+Aston Martin,Coupe,2019,155644,Diesel,Automatic,44057.825917286835
+Land Rover,SUV,2021,122925,Petrol,Manual,29684.057777415186
+Lamborghini,Coupe,2017,9136,Diesel,Automatic,119968.84314809856
+Honda,Hatchback,2022,66868,Petrol,Automatic,16898.63630782357
+Audi,Sedan,2006,87263,Hybrid,Automatic,13886.337115603317
+Hyundai,Convertible,2017,37167,Electric,Manual,19034.607727854032
+Porsche,Coupe,2017,115957,Hybrid,Manual,54772.95922332869
+Ferrari,SUV,2019,20479,Hybrid,Manual,143094.85580341262
+Ferrari,Coupe,2014,124392,Hybrid,Automatic,79304.35258798004
+Mercedes,SUV,2007,167448,Diesel,Manual,9813.180111942827
+Land Rover,Coupe,2023,140895,Diesel,Automatic,31247.80433172805
+Bugatti,SUV,2007,24585,Diesel,Manual,119784.47878605455
+Bentley,Hatchback,2018,153344,Electric,Manual,57950.845288251956
+Lamborghini,SUV,2012,31619,Diesel,Manual,94872.15998062896
+Lamborghini,SUV,2008,80069,Petrol,Manual,61827.93026905216
+Bugatti,Sedan,2015,44895,Hybrid,Automatic,156313.57830385663
+BMW,SUV,2015,8720,Electric,Automatic,34237.37712505143
+Porsche,Sedan,2015,24267,Electric,Automatic,83835.80087319374
+Ford,Convertible,2006,151768,Electric,Automatic,8801.577817648766
+Hyundai,Sedan,2021,166040,Electric,Manual,10053.785269105438
+Aston Martin,Hatchback,2013,58364,Electric,Automatic,76074.4696462251
+Porsche,Sedan,2006,159417,Petrol,Automatic,25693.095861663754
+Kia,Convertible,2019,56567,Hybrid,Automatic,16623.293427390054
+Lamborghini,Hatchback,2020,96229,Electric,Manual,109236.55574700225
+Bentley,Coupe,2008,197679,Hybrid,Automatic,27578.80428292891
+Mercedes,Coupe,2012,155457,Diesel,Automatic,12503.149266731822
+Ferrari,Sedan,2013,83518,Electric,Manual,102135.74195864584
+Lamborghini,Sedan,2009,87844,Electric,Manual,78788.89019386788
+Mercedes,Convertible,2020,168991,Hybrid,Automatic,14034.32252827356
+Honda,Convertible,2017,95697,Electric,Automatic,17111.197996018713
+Porsche,SUV,2011,62196,Electric,Manual,61823.21478248467
+Honda,Convertible,2021,120600,Electric,Automatic,17155.004676805
+Ford,SUV,2007,105625,Petrol,Manual,8843.082472911641
+Audi,Hatchback,2009,136567,Petrol,Automatic,15200.585476158734
+Kia,Sedan,2023,49755,Electric,Automatic,22204.105414909045
+Porsche,Hatchback,2016,38324,Petrol,Automatic,60580.5401158251
+BMW,Convertible,2011,83929,Diesel,Automatic,17075.090516446122
+Ford,Hatchback,2013,137624,Electric,Automatic,11574.618284023092
+Toyota,Hatchback,2010,56272,Diesel,Manual,13970.540073662292
+BMW,Hatchback,2021,171925,Hybrid,Manual,14330.59115425481
+Land Rover,Convertible,2020,168996,Diesel,Automatic,22968.431876050705
+Hyundai,Hatchback,2007,79462,Hybrid,Automatic,11068.627275926492
+Bentley,SUV,2008,159961,Electric,Automatic,44741.33420024507
+Porsche,Convertible,2014,59675,Hybrid,Manual,61542.95043931686
+Toyota,Hatchback,2009,78591,Hybrid,Manual,13499.30249113774
+Toyota,Convertible,2014,158706,Diesel,Manual,11996.916583643444
+Ford,Coupe,2016,37363,Diesel,Manual,17511.756911895915
+Bugatti,SUV,2014,199824,Diesel,Manual,53112.81190872092
+Land Rover,Hatchback,2017,82004,Electric,Manual,41515.60028323364
+Audi,Coupe,2015,192470,Electric,Manual,9921.037867448007
+Porsche,Coupe,2020,45718,Diesel,Manual,71314.86894151049
+Bugatti,Convertible,2012,118627,Electric,Automatic,112982.31117725349
+Ford,Coupe,2012,31870,Electric,Manual,20979.49751344849
+Hyundai,SUV,2012,42394,Hybrid,Manual,13185.720443597836
+Ferrari,SUV,2017,57057,Hybrid,Manual,119957.03705547503
+Lamborghini,Sedan,2006,84795,Diesel,Manual,61795.09919670082
+Lamborghini,SUV,2016,85409,Electric,Automatic,101580.74765274489
+Audi,Coupe,2014,18016,Hybrid,Manual,26794.117100181025
+Hyundai,SUV,2016,47137,Petrol,Automatic,11820.05706615793
+Aston Martin,Convertible,2015,136225,Electric,Automatic,55985.397943602366
+Audi,Sedan,2019,143925,Petrol,Automatic,13056.419586234975
+Porsche,Coupe,2020,17379,Diesel,Manual,78011.58627741343
+Porsche,Sedan,2021,151864,Electric,Manual,51645.015351829956
+Mercedes,Coupe,2006,126169,Diesel,Manual,10833.86464432634
+Bugatti,Convertible,2022,174439,Diesel,Automatic,82395.80108577796
+Aston Martin,Sedan,2016,154172,Diesel,Automatic,43826.457988715316
+Lamborghini,Hatchback,2023,131082,Diesel,Automatic,80081.3023193591
+Toyota,Coupe,2022,118089,Diesel,Automatic,14287.221949313445
+Bugatti,Hatchback,2021,199528,Electric,Manual,79280.55263145527
+Kia,Sedan,2010,16049,Petrol,Manual,14761.640456264606
+Porsche,Hatchback,2019,136858,Electric,Manual,55132.471036856514
+Land Rover,Hatchback,2007,166771,Electric,Automatic,17324.473476960316
+Bentley,Sedan,2010,127784,Electric,Automatic,54260.72675563173
+Hyundai,Convertible,2007,52691,Hybrid,Manual,13399.146358018093
+BMW,Hatchback,2005,173112,Hybrid,Manual,10730.994852750153
+Audi,Hatchback,2017,62986,Electric,Automatic,25344.942687344825
+Porsche,Convertible,2018,174834,Petrol,Manual,30148.482186766807
+Bugatti,Hatchback,2017,159672,Electric,Manual,99398.39024870782
+Aston Martin,Hatchback,2008,99774,Diesel,Automatic,44885.98836664577
+Bentley,Hatchback,2011,155882,Hybrid,Automatic,44307.709015956796
+Land Rover,SUV,2014,110315,Hybrid,Automatic,29175.577889976335
+Bugatti,Convertible,2011,62204,Electric,Manual,141598.92085575522
+BMW,Hatchback,2019,25085,Electric,Automatic,34948.80555769433
+Bentley,Convertible,2019,182926,Petrol,Manual,37288.8488601145
+Kia,Coupe,2008,175851,Petrol,Manual,5597.523707382948
+BMW,Coupe,2010,192279,Diesel,Automatic,8879.073555468478
+Ford,Hatchback,2009,38980,Electric,Manual,17552.832657383966
+Honda,Convertible,2016,61117,Electric,Automatic,18316.064089104813
+Ford,Convertible,2005,150213,Electric,Automatic,8441.253655467872
+Lamborghini,Convertible,2012,145416,Hybrid,Manual,57501.912017357114
+Bugatti,SUV,2005,20896,Diesel,Manual,111229.31648418122
+Porsche,Coupe,2009,94353,Petrol,Automatic,40354.54070249347
+Porsche,Convertible,2010,34813,Hybrid,Automatic,62080.228840678705
+Porsche,Convertible,2007,70679,Hybrid,Automatic,48508.086593952976
+Land Rover,SUV,2019,146753,Hybrid,Automatic,30133.467415875504
+Honda,SUV,2009,8228,Hybrid,Automatic,17015.616169221306
+Ford,Convertible,2018,140654,Diesel,Automatic,11642.854557634446
+Honda,Sedan,2022,16397,Electric,Manual,29960.940423812437
+Ferrari,Convertible,2020,174871,Petrol,Manual,56358.12502559126
+Bugatti,Convertible,2010,42011,Petrol,Manual,119713.28102384704
+Honda,SUV,2018,84183,Hybrid,Manual,18454.895573312555
+Toyota,SUV,2012,98254,Hybrid,Automatic,13803.433251485729
+Audi,Convertible,2011,180336,Diesel,Manual,9370.605148233586
+Audi,Convertible,2012,47317,Hybrid,Manual,23303.151699500828
+Toyota,Convertible,2017,183986,Petrol,Automatic,9386.031691047401
+Bentley,SUV,2010,107489,Petrol,Manual,49983.02344730027
+Mercedes,Convertible,2022,181326,Electric,Automatic,17231.01240417273
+Land Rover,Convertible,2006,45096,Electric,Automatic,31870.14161735681
+Bentley,Hatchback,2012,58785,Petrol,Automatic,67004.68493837822
+BMW,Sedan,2015,57344,Petrol,Automatic,19692.52701243446
+Aston Martin,Coupe,2005,125382,Diesel,Automatic,32874.63043957485
+Land Rover,Sedan,2010,164484,Diesel,Manual,17284.39620794748
+Land Rover,Hatchback,2020,115489,Petrol,Manual,29029.12130049644
+BMW,Coupe,2016,187730,Hybrid,Manual,12924.79024170524
+Honda,Convertible,2015,185621,Electric,Automatic,8683.161900574103
+Ford,Hatchback,2014,16549,Petrol,Manual,17657.687610633682
+Ford,Convertible,2007,30739,Hybrid,Manual,11983.116760168992
+Audi,SUV,2017,26209,Petrol,Manual,24028.912915719804
+Hyundai,Hatchback,2007,112051,Electric,Manual,10358.529985993844
+Bentley,SUV,2019,20116,Electric,Automatic,117951.23299575894
+Ferrari,Hatchback,2020,25045,Diesel,Manual,133019.45460821508
+Bugatti,Hatchback,2017,162399,Diesel,Automatic,80087.90912940969
+Lamborghini,SUV,2021,40709,Diesel,Automatic,116238.22557249549
+Kia,Coupe,2007,48617,Diesel,Manual,12299.504191320555
+Ford,Sedan,2015,196211,Electric,Automatic,4548.607290964483
+Bugatti,Convertible,2023,162977,Hybrid,Automatic,104276.40927783842
+Kia,Hatchback,2015,124779,Hybrid,Automatic,12614.137373542384
+Bugatti,Convertible,2020,47919,Hybrid,Automatic,175464.53291598265
+Honda,SUV,2007,88521,Petrol,Automatic,9833.894642572483
+Kia,Convertible,2010,194518,Diesel,Automatic,7618.571724760721
+Lamborghini,SUV,2018,188500,Diesel,Automatic,47596.74244659673
+Bugatti,Convertible,2022,183966,Electric,Manual,94240.27600945631
+Toyota,Sedan,2021,11447,Electric,Manual,29880.054172686734
+Lamborghini,Sedan,2008,10499,Petrol,Automatic,87414.81027641876
+Kia,Sedan,2019,44041,Petrol,Automatic,16149.378719727556
+Lamborghini,Sedan,2015,36315,Hybrid,Manual,111059.81399366698
+Bugatti,Sedan,2007,137371,Electric,Manual,85789.6812164609
+Mercedes,Sedan,2007,125506,Diesel,Manual,13852.834296075735
+Bugatti,SUV,2020,141066,Hybrid,Manual,110497.50801297156
+Bugatti,Hatchback,2009,143561,Diesel,Automatic,71777.59662051915
+Honda,Convertible,2014,96647,Hybrid,Automatic,14918.758553087571
+Bentley,Sedan,2023,37355,Diesel,Manual,100969.22129638368
+Toyota,SUV,2008,78805,Petrol,Manual,11205.11112885813
+Ferrari,SUV,2023,73367,Hybrid,Manual,127095.91707803222
+Ford,SUV,2015,114906,Diesel,Manual,13813.971774304217
+Land Rover,Hatchback,2006,122409,Diesel,Automatic,19802.470320468794
+BMW,Convertible,2014,82355,Electric,Manual,23796.49834407714
+Bentley,Hatchback,2015,121220,Hybrid,Manual,61039.58579009158
+BMW,Coupe,2020,92173,Diesel,Manual,24480.412962443217
+Honda,SUV,2023,6996,Electric,Automatic,29585.910027754744
+Toyota,Coupe,2015,49387,Diesel,Automatic,16790.12794378569
+Porsche,Sedan,2018,8089,Hybrid,Automatic,85461.62815696314
+Bugatti,Sedan,2006,103827,Petrol,Manual,77942.62623577873
+Porsche,Hatchback,2009,25659,Hybrid,Manual,60204.224261241594
+Porsche,Convertible,2009,50178,Hybrid,Manual,53474.31841891501
+Aston Martin,Coupe,2023,100965,Diesel,Automatic,69240.59612914686
+Audi,Convertible,2016,86268,Diesel,Automatic,19032.213954002586
+Porsche,Hatchback,2022,90042,Hybrid,Manual,68560.93972557588
+Ford,Sedan,2008,111471,Electric,Manual,11883.773883371316
+Mercedes,Convertible,2021,75111,Electric,Automatic,33277.304851883266
+Audi,Convertible,2014,170637,Electric,Manual,13083.636316815495
+Honda,Sedan,2010,105435,Diesel,Manual,10139.312666226271
+Land Rover,Coupe,2018,94242,Diesel,Manual,32695.111492445663
+Bentley,Sedan,2015,118204,Hybrid,Automatic,62070.19206841636
+Mercedes,Convertible,2015,158956,Petrol,Manual,14922.36151732528
+Lamborghini,Coupe,2022,22199,Diesel,Manual,130440.80061318599
+Kia,Coupe,2022,65038,Hybrid,Manual,20330.564493363476
+Aston Martin,Sedan,2015,62786,Hybrid,Manual,73280.04652426233
+Mercedes,Convertible,2016,114636,Petrol,Automatic,21114.287491022453
+Ferrari,Hatchback,2009,54294,Electric,Automatic,102146.59915820882
+Porsche,Convertible,2013,170250,Hybrid,Automatic,31032.9049762274
+Honda,SUV,2013,148737,Hybrid,Manual,13313.920738815417
+Hyundai,Hatchback,2014,5534,Hybrid,Automatic,19521.360709685152
+Kia,Coupe,2023,96828,Electric,Manual,15520.30171419012
+BMW,Hatchback,2005,41132,Electric,Automatic,24083.484867956042
+Ford,Coupe,2011,120720,Petrol,Manual,8388.499072336825
+BMW,Coupe,2008,41110,Diesel,Automatic,19508.1526134123
+Mercedes,Hatchback,2005,194826,Electric,Automatic,10997.734708624806
+Land Rover,Coupe,2019,68580,Diesel,Automatic,41754.23267048504
+BMW,Coupe,2012,158541,Diesel,Manual,11173.617857338104
+Ferrari,SUV,2016,69016,Electric,Manual,121948.59174304016
+Honda,Convertible,2022,51233,Hybrid,Manual,23148.122454614168
+Lamborghini,Convertible,2019,134863,Petrol,Automatic,66101.96113209202
+Land Rover,SUV,2021,194304,Diesel,Manual,18698.699003574744
+Bentley,Hatchback,2018,111311,Hybrid,Manual,73259.00564486034
+Ford,Sedan,2018,39409,Electric,Manual,19048.46687608756
+Ferrari,Sedan,2022,155396,Diesel,Manual,74951.48756383832
+Ferrari,Sedan,2022,144810,Diesel,Manual,79485.37069175478
+BMW,SUV,2020,29054,Diesel,Manual,31109.66314340605
+Porsche,SUV,2005,34709,Hybrid,Automatic,51266.06103285652
+BMW,Coupe,2015,114321,Hybrid,Automatic,22971.403173693718
+Mercedes,Sedan,2019,5363,Hybrid,Manual,41096.667301057365
+Bentley,Hatchback,2016,15358,Diesel,Automatic,91301.16337497352
+Audi,Hatchback,2012,139312,Diesel,Automatic,14287.548780847503
+Land Rover,Sedan,2010,50689,Petrol,Manual,34075.16414576675
+BMW,Sedan,2007,6936,Petrol,Manual,19870.289608499985
+Honda,Sedan,2017,117272,Hybrid,Automatic,14495.065601467817
+Hyundai,SUV,2017,96074,Hybrid,Manual,15615.453103423739
+Ford,SUV,2006,180037,Electric,Automatic,3714.7819725883965
+Bugatti,SUV,2009,5882,Hybrid,Automatic,151360.66004304684
+BMW,Convertible,2021,156296,Petrol,Automatic,14039.710204884403
+Honda,Hatchback,2010,110227,Petrol,Manual,10564.704997433502
+Land Rover,Hatchback,2006,130865,Petrol,Automatic,20098.109076337725
+Honda,Coupe,2008,128745,Diesel,Manual,5526.994956090108
+Ford,SUV,2015,166897,Diesel,Manual,9564.277331615845
+Audi,Convertible,2012,33885,Hybrid,Manual,27412.338276946244
+Honda,Convertible,2016,176128,Electric,Manual,9367.462260501205
+Hyundai,Hatchback,2012,139275,Electric,Manual,11357.163220176184
+Honda,SUV,2015,196313,Electric,Automatic,10277.152096049082
+Honda,Coupe,2012,138316,Diesel,Manual,7440.96962768504
+Honda,SUV,2012,103322,Petrol,Manual,12496.175917800629
+Lamborghini,Sedan,2021,73619,Petrol,Manual,98528.58879889667
+Lamborghini,SUV,2020,26584,Diesel,Manual,121260.97032990516
+Audi,Sedan,2018,13521,Electric,Manual,34094.88427830769
+BMW,Sedan,2015,186089,Electric,Automatic,11895.314427290808
+Honda,Coupe,2011,38541,Hybrid,Manual,19027.063640304368
+Aston Martin,Hatchback,2020,34063,Hybrid,Manual,93661.57934784748
+Bentley,SUV,2017,75268,Electric,Automatic,88447.08658106459
+Aston Martin,Sedan,2019,131218,Diesel,Manual,52182.94525437815
+BMW,SUV,2020,123206,Electric,Automatic,24313.691837002018
+Audi,Hatchback,2013,175635,Hybrid,Automatic,9395.791264673684
+Porsche,Hatchback,2007,175824,Electric,Automatic,28190.01232887617
+Porsche,Convertible,2023,138639,Diesel,Automatic,47944.34517441302
+Toyota,Hatchback,2009,152193,Petrol,Manual,10148.205422048983
+Aston Martin,Coupe,2014,137746,Diesel,Manual,41320.7521040684
+BMW,Sedan,2021,81411,Diesel,Automatic,26502.153663753725
+BMW,Convertible,2019,114876,Hybrid,Automatic,24362.73711840378
+Kia,Coupe,2012,165212,Diesel,Manual,4576.834244278207
+Mercedes,SUV,2019,145399,Diesel,Automatic,15512.543271289385
+Bugatti,Sedan,2018,28331,Hybrid,Automatic,184371.07726984972
+Land Rover,Hatchback,2011,28004,Hybrid,Automatic,39453.721767095594
+Kia,Sedan,2016,124243,Petrol,Manual,14860.755660732677
+Hyundai,SUV,2021,146564,Electric,Automatic,10124.626986719752
+Lamborghini,Convertible,2021,190869,Diesel,Manual,49473.15210748069
+Lamborghini,Convertible,2014,194167,Hybrid,Manual,43504.60559412092
+Mercedes,Convertible,2023,149821,Petrol,Manual,18092.142798652567
+Ford,Hatchback,2018,68217,Electric,Automatic,19719.192181058675
+Ford,Coupe,2015,94044,Hybrid,Automatic,15053.720437093602
+Audi,Coupe,2006,14045,Electric,Manual,22945.181126056345
+Ferrari,Sedan,2022,25116,Electric,Manual,164728.58228425912
+Mercedes,Hatchback,2011,23667,Diesel,Manual,27270.60954636207
+Bugatti,Convertible,2016,80057,Diesel,Automatic,127629.24699462425
+BMW,Convertible,2006,79205,Hybrid,Automatic,17853.139135924113
+Ford,SUV,2022,32302,Electric,Manual,25180.113783626046
+Bugatti,SUV,2010,147355,Hybrid,Manual,81749.97217513669
+Honda,Convertible,2014,167007,Hybrid,Automatic,8307.88451477802
+Aston Martin,Convertible,2019,77534,Electric,Manual,84132.2909602227
+Aston Martin,Hatchback,2009,167696,Hybrid,Automatic,32934.42721172249
+Ferrari,Coupe,2007,18440,Electric,Automatic,110673.57803488022
+Bentley,SUV,2009,116001,Electric,Manual,57339.88742036514
+BMW,Coupe,2012,51501,Electric,Manual,27636.19184052258
+Land Rover,Hatchback,2012,137341,Electric,Automatic,26832.171690435716
+Land Rover,Convertible,2012,12868,Petrol,Automatic,39402.329973906504
+Hyundai,Coupe,2016,166323,Electric,Automatic,8349.085036325989
+Land Rover,Convertible,2012,82909,Diesel,Automatic,30620.666119795194
+Honda,Convertible,2015,89523,Diesel,Automatic,15467.6692726649
+Honda,Sedan,2018,174801,Diesel,Manual,9740.174785868887
+Aston Martin,Coupe,2012,20734,Electric,Automatic,86078.55830017381
+Mercedes,Coupe,2014,178501,Diesel,Automatic,15098.240009475958
+Ferrari,Convertible,2011,177409,Petrol,Automatic,44859.11470273338
+Audi,Hatchback,2021,176397,Hybrid,Manual,15776.997703879691
+Hyundai,Sedan,2008,88600,Electric,Manual,13062.209668374757
+Ford,Convertible,2017,198586,Diesel,Automatic,7928.217708369997
+Bugatti,SUV,2008,13433,Petrol,Automatic,124448.56821582826
+Mercedes,SUV,2009,145183,Hybrid,Manual,14189.483868418507
+Ford,Sedan,2008,108986,Petrol,Manual,10659.856267912863
+Mercedes,Hatchback,2022,68753,Diesel,Manual,29671.853833162164
+Mercedes,Convertible,2010,118783,Petrol,Manual,14919.37719429901
+Mercedes,Coupe,2006,26751,Hybrid,Automatic,23295.176545438087
+Aston Martin,Sedan,2015,152525,Diesel,Manual,41621.73202231951
+Land Rover,Hatchback,2018,175040,Hybrid,Automatic,21692.733098495864
+Ferrari,Coupe,2009,166149,Petrol,Automatic,45547.15976325067
+Audi,SUV,2010,170847,Electric,Manual,11934.443663866441
+Land Rover,SUV,2014,194216,Electric,Manual,19117.737423364008
+Mercedes,Coupe,2012,53570,Electric,Manual,30424.53982489171
+Toyota,Sedan,2018,182169,Electric,Manual,10940.809507840202
+Bentley,SUV,2007,29503,Hybrid,Automatic,74632.85076663166
+Ford,Convertible,2016,138851,Electric,Automatic,11743.724476657284
+BMW,Coupe,2020,91840,Hybrid,Automatic,23999.707241808028
+Kia,Coupe,2021,136827,Diesel,Manual,10938.168379582676
+Land Rover,SUV,2005,44263,Electric,Automatic,29535.21195076228
+Bugatti,Sedan,2014,113491,Hybrid,Manual,112965.6282287064
+Aston Martin,Convertible,2014,60087,Electric,Automatic,76749.25538806875
+Hyundai,Sedan,2006,178353,Electric,Manual,5525.6137478305955
+Lamborghini,Hatchback,2013,56482,Electric,Automatic,107150.8586424314
+Audi,Hatchback,2017,190929,Hybrid,Automatic,11720.574866876836
+BMW,SUV,2020,127989,Petrol,Manual,17641.152212879817
+Honda,SUV,2022,153472,Electric,Automatic,10976.707721217348
+Porsche,SUV,2023,45115,Electric,Automatic,94015.67404484579
+Toyota,Hatchback,2016,19249,Diesel,Manual,21298.692050214697
+Lamborghini,Sedan,2012,182897,Petrol,Manual,42242.82519454738
+Kia,Sedan,2021,115361,Hybrid,Manual,13261.702376014391
+BMW,SUV,2019,29600,Diesel,Manual,27346.00460343299
+Lamborghini,Convertible,2014,42706,Electric,Manual,116965.68012789663
+BMW,Sedan,2019,24222,Diesel,Automatic,29832.86772389947
+Bugatti,Hatchback,2019,104041,Diesel,Manual,123220.67078860343
+Toyota,Coupe,2011,109504,Electric,Automatic,16602.775330989833
+Kia,Coupe,2017,46139,Petrol,Automatic,15751.693699696265
+Honda,Coupe,2021,119919,Petrol,Manual,13577.842755818301
+Mercedes,Convertible,2013,46302,Diesel,Automatic,25461.106179458384
+Ford,SUV,2012,92838,Electric,Automatic,11863.165161053
+Honda,Hatchback,2022,144718,Hybrid,Manual,15292.711274224574
+Mercedes,Convertible,2017,149615,Diesel,Automatic,18450.864243373744
+Porsche,Hatchback,2020,158857,Hybrid,Manual,44267.89903744379
+Aston Martin,Hatchback,2013,83353,Diesel,Manual,54921.70104760375
+Ferrari,SUV,2016,167478,Diesel,Manual,57067.78076229448
+Ferrari,Coupe,2016,93992,Electric,Automatic,108952.33586308928
+Ferrari,SUV,2010,56428,Electric,Automatic,104374.4735055398
+Audi,Convertible,2023,28777,Hybrid,Automatic,35131.38411787049
+Land Rover,Convertible,2011,62939,Hybrid,Automatic,35651.277178985285
+Bentley,Convertible,2007,189098,Petrol,Manual,26670.48245927394
+Hyundai,SUV,2020,91450,Electric,Automatic,16399.467880762826
+Hyundai,Hatchback,2022,165625,Diesel,Manual,9720.9463224685
+Land Rover,Hatchback,2020,28548,Diesel,Automatic,48430.62487225331
+Ferrari,Sedan,2011,199293,Petrol,Automatic,33965.002839158726
+Ford,Convertible,2008,173337,Electric,Automatic,8071.447933468517
+Kia,Hatchback,2012,130549,Diesel,Automatic,5185.346450304707
+Toyota,Sedan,2017,176773,Petrol,Automatic,7760.60541976734
+Kia,Hatchback,2017,187359,Petrol,Manual,7546.687476545669
+Toyota,Convertible,2021,142799,Diesel,Automatic,14570.876380825846
+Kia,Coupe,2021,186789,Diesel,Automatic,8599.934912698842
+Bentley,Convertible,2009,168499,Hybrid,Automatic,35668.46193925355
+Audi,SUV,2010,152764,Electric,Automatic,15330.576793298374
+Audi,Hatchback,2023,36625,Hybrid,Manual,30681.1329027159
+Ferrari,Hatchback,2017,29918,Petrol,Automatic,114841.88542713653
+Porsche,SUV,2018,177208,Diesel,Manual,31003.921383110715
+Mercedes,SUV,2008,119826,Hybrid,Automatic,15488.26829345677
+Porsche,Coupe,2011,119881,Petrol,Manual,35697.00814610428
+Lamborghini,Hatchback,2012,188481,Electric,Manual,47314.06348392258
+Audi,Hatchback,2017,20577,Diesel,Manual,26587.19082956315
+Audi,Coupe,2010,90155,Hybrid,Manual,18768.06515644604
+Honda,Sedan,2010,116776,Electric,Manual,12504.569341990338
+Honda,Coupe,2007,104246,Hybrid,Automatic,8769.588039619442
+Mercedes,Convertible,2007,163761,Petrol,Manual,10897.309752146963
+Bugatti,Hatchback,2017,147226,Electric,Automatic,105887.40112435068
+Lamborghini,SUV,2006,99948,Hybrid,Manual,61610.5782104265
+Porsche,Convertible,2020,26341,Electric,Manual,91403.5540018815
+Ford,Hatchback,2010,102554,Petrol,Automatic,9479.174689215535
+Honda,Coupe,2012,112798,Electric,Manual,11187.138929240959
+Ford,Convertible,2012,51330,Hybrid,Manual,17812.47053030729
+BMW,Hatchback,2010,92759,Petrol,Manual,19009.83598508505
+Honda,Sedan,2018,91807,Diesel,Manual,18407.697256463423
+Bentley,Sedan,2007,38313,Hybrid,Automatic,71670.41222623449
+Bugatti,SUV,2014,51900,Hybrid,Manual,147869.87019181458
+Lamborghini,Hatchback,2007,83840,Petrol,Manual,60370.52471857714
+Aston Martin,Sedan,2016,170767,Petrol,Automatic,34656.30804574017
+Mercedes,Coupe,2021,166297,Diesel,Automatic,19423.925529338667
+BMW,Hatchback,2009,91072,Hybrid,Manual,18488.136756552263
+Aston Martin,Coupe,2013,101367,Petrol,Manual,51721.00576038034
+Lamborghini,Coupe,2011,54156,Diesel,Automatic,85619.95646657915
+Porsche,Sedan,2008,92453,Diesel,Manual,40963.53378412131
+Ferrari,Hatchback,2017,163901,Petrol,Automatic,55229.096934405745
+Bentley,Convertible,2017,30938,Hybrid,Manual,98416.53264202362
+Lamborghini,Sedan,2014,64164,Electric,Automatic,106063.64621431944
+Bentley,Sedan,2022,190602,Electric,Automatic,51539.81473485447
+Land Rover,Hatchback,2021,65282,Diesel,Automatic,42372.31406815044
+Bentley,Hatchback,2017,52801,Electric,Manual,96967.81205456279
+Ford,Coupe,2021,145537,Electric,Manual,15161.108276597559
+Land Rover,Hatchback,2008,8326,Petrol,Manual,33796.21297625377
+Kia,Coupe,2005,139731,Diesel,Manual,2993.5581755451954
+Aston Martin,Sedan,2005,196361,Hybrid,Automatic,23288.05686186512
+Ferrari,SUV,2019,163666,Diesel,Automatic,64555.46894118031
+Land Rover,Convertible,2017,120819,Petrol,Automatic,26447.726170701317
+Porsche,Sedan,2021,9763,Electric,Manual,99669.55409906538
+BMW,Hatchback,2012,146900,Hybrid,Manual,16076.111538960926
+Lamborghini,Convertible,2022,52588,Diesel,Manual,114802.02120180342
+Toyota,SUV,2017,16221,Electric,Automatic,22855.589774827506
+BMW,SUV,2018,147283,Diesel,Manual,18129.414049746054
+Kia,Coupe,2012,18569,Hybrid,Manual,19400.32696930798
+BMW,Convertible,2012,42860,Diesel,Automatic,22274.468170952234
+Audi,Coupe,2019,50337,Diesel,Automatic,22451.02084061612
+Porsche,Sedan,2017,188383,Diesel,Manual,30065.472210204432
+Toyota,Convertible,2011,149587,Electric,Automatic,10181.08854123286
+Land Rover,Sedan,2009,76695,Hybrid,Manual,32146.262992627875
+Land Rover,Coupe,2021,111749,Hybrid,Automatic,40659.784139850555
+Land Rover,Convertible,2020,160976,Electric,Automatic,27042.407431216725
+Kia,Coupe,2006,196007,Electric,Automatic,4320.857400281513
+Ford,Convertible,2022,48790,Electric,Manual,22498.05180967733
+Aston Martin,Coupe,2021,73580,Petrol,Manual,72489.98954203843
+Lamborghini,SUV,2011,10636,Diesel,Manual,104006.54969432991
+Bugatti,Coupe,2017,82129,Diesel,Automatic,129350.25978064945
+Hyundai,SUV,2022,138964,Hybrid,Automatic,10199.433328913223
+Aston Martin,Coupe,2018,26672,Diesel,Automatic,82573.42993862317
+Kia,Convertible,2022,10812,Petrol,Automatic,18453.32681064303
+Mercedes,Convertible,2017,5654,Electric,Manual,40289.26541652868
+Porsche,Convertible,2015,59633,Hybrid,Manual,65344.233554948405
+Lamborghini,Hatchback,2020,22143,Hybrid,Manual,132920.06794799314
+Aston Martin,Sedan,2021,60934,Diesel,Automatic,77163.4198636293
+Ferrari,Convertible,2012,72334,Hybrid,Automatic,95626.03256613851
+Kia,SUV,2023,108463,Electric,Manual,16442.588174905875
+Audi,Convertible,2019,130851,Hybrid,Automatic,18803.596085745634
+Hyundai,Hatchback,2013,34087,Electric,Manual,17974.572982791626
+Audi,SUV,2014,147690,Petrol,Automatic,14643.269606601805
+Land Rover,Hatchback,2016,13446,Petrol,Automatic,42526.32940196784
+Hyundai,SUV,2005,107127,Electric,Manual,9021.172739630125
+Aston Martin,Coupe,2013,53867,Diesel,Manual,62970.95096866518
+Ferrari,Sedan,2019,187100,Hybrid,Automatic,57785.13115107372
+Land Rover,Sedan,2005,65101,Diesel,Manual,26223.184369289575
+Bugatti,Hatchback,2016,163272,Hybrid,Manual,84044.71625761024
+Porsche,Sedan,2007,93074,Petrol,Automatic,36639.92040990814
+Mercedes,Hatchback,2015,197537,Petrol,Automatic,11961.125444880065
+Lamborghini,Hatchback,2006,123422,Petrol,Automatic,48948.70166405181
+Ford,Hatchback,2020,92892,Hybrid,Manual,16963.10335914119
+Audi,Sedan,2013,125044,Petrol,Automatic,15192.48200846176
+Audi,Hatchback,2019,44148,Petrol,Automatic,23785.666755165563
+Land Rover,Sedan,2016,87928,Petrol,Automatic,30852.21488114106
+Bentley,Hatchback,2005,156770,Petrol,Automatic,32523.27567110724
+Hyundai,Convertible,2017,178542,Diesel,Automatic,8882.667269137313
+Honda,Hatchback,2018,56660,Petrol,Manual,15571.281067553346
+Bugatti,SUV,2012,189982,Petrol,Automatic,50694.66926048302
+Lamborghini,Hatchback,2012,40450,Diesel,Automatic,90273.32667727952
+Hyundai,Coupe,2016,192535,Diesel,Manual,7392.159341198869
+Bentley,Hatchback,2005,38757,Hybrid,Automatic,63670.25228591515
+BMW,SUV,2015,83012,Electric,Automatic,26012.890516200776
+Hyundai,SUV,2012,111750,Petrol,Manual,11858.415830848346
+Ford,Sedan,2014,132043,Petrol,Automatic,9625.479363310389
+Lamborghini,Convertible,2023,167462,Petrol,Manual,59906.89052947732
+Aston Martin,Hatchback,2015,61116,Hybrid,Automatic,74603.62778474935
+Bugatti,Sedan,2011,149233,Petrol,Manual,69418.2840125087
+Bentley,Convertible,2015,37152,Electric,Manual,98196.97016248193
+BMW,Hatchback,2021,111379,Diesel,Automatic,22742.93253985532
+Porsche,Coupe,2005,25836,Hybrid,Manual,52832.02128082367
+Toyota,Hatchback,2012,191720,Diesel,Manual,7112.557915464145
+Bentley,SUV,2010,162403,Petrol,Automatic,35343.55924178603
+Toyota,SUV,2022,146835,Petrol,Automatic,13690.007953442939
+Lamborghini,Coupe,2010,74444,Petrol,Manual,71365.37496067451
+Audi,Sedan,2009,98109,Electric,Automatic,18940.327816606215
+Bentley,Convertible,2017,155259,Electric,Manual,59671.800836333656
+Porsche,Hatchback,2023,148029,Hybrid,Manual,52727.458887112036
+Mercedes,SUV,2012,140451,Diesel,Automatic,18682.091585652073
+Land Rover,Sedan,2013,164031,Petrol,Automatic,17887.043317777094
+Toyota,Coupe,2021,87018,Petrol,Manual,20295.408921012935
+Land Rover,SUV,2007,128076,Petrol,Automatic,17758.18322481723
+Ford,Coupe,2023,163177,Petrol,Automatic,12963.466294564689
+Mercedes,Hatchback,2015,136949,Electric,Manual,19593.486211962936
+Land Rover,Convertible,2021,184425,Diesel,Manual,20746.320305692872
+Kia,SUV,2023,88788,Diesel,Manual,15467.46111774446
+Kia,SUV,2006,101870,Hybrid,Manual,8332.624475257973
+BMW,Hatchback,2012,88308,Electric,Manual,22891.20184013394
+Bugatti,Sedan,2023,187639,Petrol,Manual,72216.14243524353
+Audi,Convertible,2011,62913,Diesel,Automatic,17256.79705699395
+Lamborghini,SUV,2021,7637,Diesel,Manual,131797.62755046063
+Bentley,Convertible,2010,47025,Electric,Automatic,84348.71533536441
+Honda,SUV,2023,104508,Hybrid,Automatic,17187.836431474538
+Ford,Convertible,2010,87464,Hybrid,Manual,14036.169773061325
+Toyota,Coupe,2006,33742,Petrol,Automatic,11884.645760926272
+Lamborghini,SUV,2010,16831,Hybrid,Manual,100865.13289404822
+Mercedes,Convertible,2009,118768,Diesel,Automatic,16447.97423543304
+Ferrari,Sedan,2023,90092,Hybrid,Manual,121777.19937765217
+Kia,Coupe,2008,95879,Petrol,Manual,9543.783298199733
+Ferrari,Coupe,2021,93370,Diesel,Manual,102901.93116980561
+Porsche,Sedan,2015,131537,Hybrid,Manual,47643.465115294704
+Ford,Convertible,2008,182834,Hybrid,Automatic,6440.887515476786
+Honda,Hatchback,2017,109824,Electric,Automatic,15815.152437508126
+Bentley,Sedan,2021,93741,Petrol,Automatic,73012.22497594597
+BMW,Convertible,2013,23830,Hybrid,Automatic,29044.94745917726
+Honda,Sedan,2008,60044,Electric,Automatic,13220.328406975186
+Ford,Sedan,2018,78948,Diesel,Manual,15563.545239406123
+Honda,SUV,2023,74202,Electric,Manual,22136.213805835207
+Ford,Convertible,2007,42045,Electric,Manual,13859.657341334532
+Ford,Hatchback,2018,112509,Hybrid,Manual,14002.107254733472
+Hyundai,SUV,2012,162699,Hybrid,Manual,6468.104592205915
+Toyota,Sedan,2005,20198,Hybrid,Automatic,13122.718405189475
+Aston Martin,Sedan,2014,74521,Electric,Manual,73696.61797446152
+Ferrari,Sedan,2022,111471,Diesel,Manual,96371.73153509338
+Aston Martin,Convertible,2020,34475,Petrol,Automatic,80198.66389276997
+Aston Martin,Convertible,2012,24403,Electric,Automatic,83222.30450428849
+Aston Martin,SUV,2005,8681,Hybrid,Manual,62882.231821618
+Land Rover,Hatchback,2016,96555,Petrol,Manual,31437.82037664983
+Kia,SUV,2012,123884,Diesel,Automatic,12081.788226913895
+Hyundai,Coupe,2020,98122,Petrol,Manual,14197.003087140945
+Bentley,Sedan,2022,120260,Hybrid,Manual,76687.07984887285
+Hyundai,Sedan,2008,178364,Electric,Manual,5376.412773344747
+Audi,Sedan,2010,110386,Electric,Automatic,17636.975524897793
+Audi,SUV,2016,141701,Hybrid,Manual,17826.50131563661
+Land Rover,SUV,2013,98246,Electric,Manual,33054.85058815915
+Kia,Sedan,2019,100864,Hybrid,Automatic,13535.428659560386
+Honda,SUV,2020,13417,Electric,Automatic,27549.3983355623
+Toyota,Convertible,2016,123888,Electric,Automatic,15603.715456182525
+Kia,Convertible,2018,170837,Electric,Manual,8565.049361575975
+Land Rover,SUV,2017,79499,Diesel,Automatic,33451.330689189635
+Ford,Sedan,2006,135908,Diesel,Manual,9685.478372047508
+Mercedes,SUV,2007,192646,Hybrid,Automatic,6485.16482468862
+Toyota,SUV,2014,32675,Diesel,Manual,19126.692768455454
+Bugatti,SUV,2013,176635,Hybrid,Automatic,70850.82534691996
+Ferrari,Coupe,2012,16332,Petrol,Manual,105052.68887454503
+Toyota,Convertible,2014,24177,Petrol,Manual,16254.943350286649
+Land Rover,Hatchback,2023,135560,Diesel,Automatic,35034.246403042656
+Ford,Hatchback,2007,62104,Petrol,Automatic,11587.106603532575
+Ford,Coupe,2009,89335,Petrol,Manual,11297.481178178383
+BMW,SUV,2007,119938,Electric,Automatic,15175.653859834736
+Aston Martin,Coupe,2020,85730,Electric,Manual,82079.60949870176
+Kia,Coupe,2021,141023,Hybrid,Automatic,12027.592980865731
+Ford,Sedan,2019,33333,Petrol,Automatic,20478.12472387752
+Audi,Convertible,2007,26673,Hybrid,Manual,21707.176097141677
+Aston Martin,Hatchback,2016,119421,Hybrid,Automatic,58023.17175960486
+Bentley,SUV,2013,45870,Petrol,Automatic,72501.7528147228
+Mercedes,Hatchback,2016,132536,Diesel,Manual,19029.028348626896
+Land Rover,Hatchback,2019,76101,Petrol,Manual,34415.83471538581
+Ferrari,Convertible,2006,27821,Electric,Automatic,104977.71976205507
+Kia,Hatchback,2022,30494,Petrol,Manual,16964.359121707566
+Lamborghini,Hatchback,2016,104477,Diesel,Automatic,77369.50149649638
+Audi,Coupe,2008,131083,Hybrid,Automatic,15824.097706282442
+Porsche,Convertible,2020,117698,Hybrid,Manual,59050.95394510605
+Bugatti,Sedan,2020,116560,Electric,Manual,142090.8511195972
+Honda,SUV,2005,136907,Electric,Manual,8539.25896538168
+Ford,Hatchback,2006,23646,Electric,Manual,15711.642469416449
+Lamborghini,SUV,2007,128777,Hybrid,Manual,56189.0050186618
+Ford,Sedan,2021,82360,Electric,Manual,19577.784085963707
+Toyota,SUV,2005,42335,Petrol,Automatic,10394.007958881304
+Audi,Sedan,2010,74351,Hybrid,Automatic,21250.84849859323
+Toyota,Coupe,2019,119934,Diesel,Manual,14247.031463906667
+BMW,Hatchback,2018,138501,Hybrid,Automatic,17818.51480657509
+Toyota,Sedan,2019,46950,Petrol,Automatic,18003.41536837884
+BMW,SUV,2018,65654,Petrol,Automatic,24092.46873326307
+Bugatti,Hatchback,2009,112422,Electric,Automatic,102339.07042566237
+Land Rover,Coupe,2010,114934,Hybrid,Manual,28189.235814248936
+BMW,Hatchback,2021,124975,Hybrid,Automatic,22454.25245361462
+Lamborghini,Sedan,2015,96186,Hybrid,Automatic,88663.76342553915
+Aston Martin,Coupe,2020,109234,Diesel,Manual,61161.495581701856
+Ford,SUV,2016,107326,Electric,Manual,13354.428330321676
+Honda,Coupe,2019,82527,Petrol,Manual,13512.307050183996
+Aston Martin,Coupe,2008,91704,Petrol,Manual,43739.33037913137
+Ferrari,Convertible,2022,167171,Electric,Automatic,79907.6220500677
+Land Rover,Coupe,2007,175457,Petrol,Manual,13205.030408013627
+Toyota,Coupe,2012,171991,Petrol,Automatic,7975.667999377651
+Porsche,Hatchback,2007,101952,Electric,Automatic,44028.32085917149
+Ferrari,SUV,2012,65782,Petrol,Manual,85824.03524163636
+Audi,Hatchback,2022,76116,Hybrid,Manual,26111.9734564976
+BMW,Hatchback,2014,94626,Diesel,Manual,20499.160361601855
+Ford,Sedan,2021,176459,Electric,Manual,10475.642769934764
+Mercedes,Hatchback,2012,151895,Diesel,Manual,16087.390008401151
+Kia,Convertible,2015,51015,Petrol,Manual,15052.319174684479
+Lamborghini,Convertible,2009,107877,Petrol,Automatic,58513.25315971755
+Honda,Sedan,2017,20339,Hybrid,Automatic,21314.669230040137
+Hyundai,SUV,2009,139563,Electric,Automatic,7212.938332007066
+Lamborghini,SUV,2017,136778,Petrol,Automatic,65230.11040701089
+Bugatti,Hatchback,2010,102493,Electric,Manual,112742.86638237406
+Mercedes,Hatchback,2009,151800,Electric,Manual,15608.178201603327
+Porsche,Hatchback,2013,143069,Electric,Automatic,44016.97968530382
+Kia,SUV,2020,196480,Electric,Automatic,8171.964660632912
+Mercedes,Coupe,2006,194169,Electric,Automatic,11937.683181537042
+Toyota,Convertible,2005,134526,Diesel,Manual,6441.643623886879
+BMW,Coupe,2012,174595,Hybrid,Manual,14960.81901048101
+Land Rover,Coupe,2023,126648,Electric,Manual,40365.174416262475
+Honda,SUV,2015,30163,Diesel,Automatic,17574.529619748297
+Bentley,Coupe,2016,153790,Petrol,Automatic,44650.59300910306
+BMW,Sedan,2016,92508,Electric,Manual,21773.00006414424
+Bentley,Hatchback,2011,44619,Petrol,Manual,66416.38489474784
+Ferrari,Sedan,2017,17126,Electric,Automatic,150184.41156748045
+Land Rover,Convertible,2012,69926,Diesel,Automatic,32658.576664046363
+Kia,Hatchback,2013,45633,Diesel,Manual,16159.36056667834
+Ford,Coupe,2011,8317,Diesel,Automatic,19332.229837243427
+Hyundai,Convertible,2019,49980,Hybrid,Manual,18642.359248203866
+Audi,Hatchback,2006,49115,Petrol,Manual,16420.248668214448
+Aston Martin,Coupe,2016,197718,Hybrid,Automatic,31667.4099487322
+Land Rover,Sedan,2005,48158,Electric,Automatic,30670.493785015697
+BMW,Hatchback,2012,192035,Petrol,Automatic,8281.301010692176
+Honda,Coupe,2009,183703,Diesel,Manual,6099.713080380965
+Aston Martin,Sedan,2019,185388,Petrol,Automatic,35434.08843099774
+Bugatti,Convertible,2005,110364,Diesel,Automatic,76633.67179737292
+Bugatti,Convertible,2005,195414,Hybrid,Manual,46350.15783585159
+Mercedes,Convertible,2014,20504,Hybrid,Manual,30488.25105976612
+Aston Martin,Convertible,2014,162732,Diesel,Automatic,34363.7208764338
+Honda,SUV,2019,42196,Diesel,Manual,16220.642326901021
+Kia,Hatchback,2021,70938,Electric,Manual,16663.140979586984
+Ferrari,Hatchback,2010,144677,Hybrid,Manual,61069.897985692936
+Bentley,SUV,2007,62388,Hybrid,Automatic,65004.75425657698
+Mercedes,Coupe,2017,60501,Electric,Automatic,33351.865154941326
+Bugatti,Coupe,2020,189381,Hybrid,Manual,79066.34964311615
+Audi,Convertible,2012,32043,Diesel,Manual,21521.37917472294
+Audi,Sedan,2019,38635,Petrol,Manual,26893.685199175667
+BMW,Coupe,2021,85691,Petrol,Automatic,21975.933675565237
+Kia,Sedan,2021,38132,Hybrid,Manual,21357.509718288315
+Ford,Hatchback,2017,20366,Electric,Manual,19836.484800317918
+Bugatti,Sedan,2021,98944,Diesel,Automatic,130127.0676341692
+Porsche,Hatchback,2010,198652,Petrol,Manual,22697.848591455848
+Kia,SUV,2021,120267,Diesel,Automatic,12221.638179256193
+Ferrari,SUV,2020,193961,Hybrid,Automatic,54967.137210875335
+Bentley,Convertible,2018,44236,Hybrid,Automatic,97872.55486299848
+Honda,Coupe,2017,9150,Petrol,Manual,21250.47468533591
+Aston Martin,Convertible,2010,116369,Hybrid,Manual,47828.66278785117
+Bugatti,Hatchback,2007,24423,Electric,Automatic,143276.8119794132
+Aston Martin,Convertible,2018,9137,Hybrid,Manual,97469.94833811071
+Audi,Sedan,2018,34992,Hybrid,Automatic,24560.417278905
+Honda,Hatchback,2019,115540,Hybrid,Manual,12941.544481854411
+Honda,SUV,2012,120140,Diesel,Automatic,12348.869621273114
+Honda,Coupe,2019,180993,Diesel,Automatic,7569.512326435875
+Audi,Hatchback,2017,126225,Petrol,Manual,16676.0540940976
+Ferrari,Hatchback,2021,71917,Petrol,Manual,107000.5548770183
+Aston Martin,Sedan,2007,78690,Petrol,Manual,47235.96115519183
+Lamborghini,Coupe,2010,39235,Hybrid,Manual,92612.00776738822
+Aston Martin,SUV,2009,24122,Diesel,Automatic,64595.00476144188
+Toyota,Hatchback,2021,28956,Electric,Automatic,26572.60791279684
+Bentley,Hatchback,2006,68879,Hybrid,Manual,58305.883888987584
+Porsche,Sedan,2019,63560,Hybrid,Manual,69807.73738458115
+Lamborghini,Convertible,2009,115310,Hybrid,Automatic,65148.94232123849
+Bentley,SUV,2010,160732,Electric,Manual,46067.33725657769
+Mercedes,Coupe,2010,6168,Petrol,Manual,25218.03042381644
+Kia,Hatchback,2022,50124,Electric,Manual,21551.44705778592
+Kia,Hatchback,2022,171969,Petrol,Manual,7936.601123945965
+Hyundai,SUV,2008,151104,Electric,Automatic,7856.660794425414
+Kia,Convertible,2021,57797,Diesel,Automatic,15692.843562463155
+Aston Martin,Hatchback,2018,40294,Hybrid,Manual,86067.78392245746
+Audi,SUV,2018,179899,Hybrid,Automatic,13944.590067752497
+Porsche,Sedan,2017,8516,Hybrid,Manual,84103.40003665078
+Ford,Convertible,2011,155823,Petrol,Manual,5729.0093462907935
+BMW,Coupe,2016,35373,Electric,Manual,30664.626907077603
+Hyundai,Hatchback,2019,127026,Diesel,Automatic,10402.579164496212
+Land Rover,SUV,2023,35270,Electric,Automatic,60008.24390735037
+Land Rover,Sedan,2015,146458,Hybrid,Automatic,23485.2855909454
+BMW,Coupe,2019,70184,Diesel,Automatic,23777.54662839249
+Bentley,SUV,2016,42879,Diesel,Automatic,81228.83173046689
+BMW,SUV,2007,54597,Hybrid,Manual,21008.43668131518
+BMW,Coupe,2021,175204,Electric,Manual,17147.384546501602
+Land Rover,Sedan,2007,8626,Hybrid,Automatic,37382.933031836445
+Hyundai,Sedan,2023,90936,Electric,Automatic,16744.178158847968
+Mercedes,Convertible,2008,86515,Diesel,Automatic,17262.09532306621
+Aston Martin,Hatchback,2007,60390,Diesel,Manual,50908.72182636312
+Honda,Coupe,2020,152717,Hybrid,Automatic,14764.858628779808
+Kia,Coupe,2016,59144,Diesel,Manual,16235.916767372655
+Kia,Coupe,2012,149454,Petrol,Manual,6744.1553911066185
+Audi,Sedan,2021,9025,Diesel,Automatic,31265.728011428688
+Hyundai,Hatchback,2011,179298,Petrol,Manual,7459.258599878994
+Audi,Convertible,2015,84380,Diesel,Manual,18584.898719055567
+Ford,SUV,2022,123910,Hybrid,Automatic,12517.978288540096
+Ford,SUV,2005,101055,Hybrid,Manual,7152.489718601066
+Audi,Coupe,2007,131189,Petrol,Automatic,13166.405969871912
+Hyundai,Hatchback,2008,139515,Hybrid,Manual,8116.401027795126
+Audi,Sedan,2017,26395,Diesel,Automatic,26757.788849312048
+Kia,Hatchback,2010,15725,Diesel,Automatic,13636.66893702141
+Lamborghini,Hatchback,2018,38461,Hybrid,Manual,118353.7838222655
+Toyota,Sedan,2009,46115,Diesel,Automatic,13103.378762741351
+Land Rover,Coupe,2020,115084,Electric,Manual,37042.707011561084
+Land Rover,Hatchback,2019,88732,Electric,Manual,44779.29818170331
+Porsche,SUV,2019,84557,Diesel,Automatic,61054.78073749808
+BMW,Sedan,2008,76260,Hybrid,Manual,19351.20354371254
+Toyota,Convertible,2012,164762,Petrol,Automatic,5945.771760199402
+Aston Martin,Coupe,2020,6407,Hybrid,Manual,104089.61228625341
+Hyundai,Sedan,2020,78568,Petrol,Manual,16201.984197488815
+Ferrari,Convertible,2008,63560,Hybrid,Automatic,88845.72415122512
+Toyota,Convertible,2017,183412,Diesel,Manual,8583.81542727251
+Porsche,Hatchback,2017,153866,Electric,Manual,45066.72384505967
+Ford,Hatchback,2006,155953,Hybrid,Manual,7359.790078185405
+Bentley,Hatchback,2007,185775,Petrol,Manual,28206.714757465073
+BMW,Sedan,2012,180426,Electric,Manual,13997.144621732075
+Porsche,Sedan,2019,96288,Petrol,Manual,52254.071700565044
+Honda,Coupe,2015,124020,Diesel,Manual,11086.297086314406
+Ferrari,Hatchback,2013,104301,Electric,Manual,92273.62222688898
+Hyundai,Convertible,2011,19390,Petrol,Automatic,12451.790699671546
+BMW,SUV,2017,32307,Hybrid,Manual,32534.051633618088
+Aston Martin,Coupe,2006,29502,Diesel,Manual,55081.848378380346
+Toyota,Sedan,2012,27486,Diesel,Automatic,18176.31009850013
+Ford,Coupe,2011,116813,Diesel,Automatic,9229.693142523252
+Mercedes,Coupe,2016,174330,Hybrid,Automatic,14213.760176949962
+Lamborghini,Coupe,2023,193788,Hybrid,Manual,55091.28244991556
+Honda,Coupe,2011,108920,Electric,Automatic,14323.398037251312
+Ferrari,SUV,2014,87768,Hybrid,Automatic,94860.88577732179
+Lamborghini,Hatchback,2020,146820,Electric,Manual,79170.232242574
+BMW,Convertible,2007,67785,Diesel,Manual,17584.075996618652
+Ford,Coupe,2014,81050,Electric,Automatic,14929.680301212551
+Ford,Coupe,2010,27738,Petrol,Automatic,16282.798060371797
+Porsche,Coupe,2022,79231,Diesel,Manual,64516.16924629112
+Land Rover,Hatchback,2022,78606,Diesel,Manual,39911.657192893304
+Land Rover,Sedan,2009,46662,Electric,Manual,41753.315759480014
+Toyota,Sedan,2011,123313,Diesel,Manual,12062.92855366371
+Porsche,SUV,2006,20123,Hybrid,Manual,54686.21422929368
+Kia,Sedan,2015,161688,Petrol,Automatic,6631.714710005094
+Toyota,Coupe,2017,16182,Electric,Manual,25914.312871636022
+Kia,Coupe,2009,95369,Electric,Manual,12171.184411552347
+Land Rover,Coupe,2010,198085,Diesel,Manual,14788.043314080713
+Porsche,SUV,2018,167403,Hybrid,Manual,37803.86774851263
+Kia,Coupe,2016,182170,Diesel,Manual,8262.859687197717
+Honda,Sedan,2008,31128,Diesel,Automatic,10946.557888337937
+Porsche,Hatchback,2010,36556,Electric,Manual,66156.22519611183
+Land Rover,Hatchback,2014,157948,Diesel,Automatic,20325.210480983897
+Toyota,Convertible,2022,145021,Petrol,Manual,11684.754268998871
+Bugatti,Sedan,2019,56962,Diesel,Automatic,151501.40003081088
+Porsche,Coupe,2012,95054,Diesel,Automatic,47615.65945939054
+Mercedes,Hatchback,2013,29099,Electric,Manual,30451.97898101843
+Ferrari,Sedan,2009,148788,Diesel,Manual,49339.711493385
+Land Rover,Hatchback,2014,188683,Hybrid,Manual,16761.24516333258
+Audi,Coupe,2010,174957,Electric,Manual,13237.678697892241
+Audi,Hatchback,2020,58144,Diesel,Manual,22685.536996762636
+Toyota,Convertible,2007,12837,Petrol,Automatic,13873.540439122688
+Toyota,Convertible,2014,185427,Petrol,Manual,8660.781862217747
+Lamborghini,Hatchback,2015,183371,Electric,Manual,53794.95518511847
+Ferrari,Sedan,2015,155231,Electric,Automatic,74656.63608127549
+Ferrari,Sedan,2021,130212,Diesel,Manual,80483.35277482575
+Honda,Sedan,2008,121680,Hybrid,Automatic,9952.872768703479
+Toyota,Hatchback,2008,111802,Diesel,Manual,12544.853749532496
+Ferrari,Sedan,2021,107413,Petrol,Automatic,88324.84133080176
+Aston Martin,Coupe,2013,56012,Hybrid,Manual,72406.32996508213
+Lamborghini,Convertible,2023,135193,Hybrid,Automatic,85395.54652540978
+Kia,Coupe,2009,195377,Hybrid,Automatic,6324.899427583884
+Ford,Sedan,2010,153178,Diesel,Manual,9825.373360533811
+Ford,Coupe,2007,63123,Petrol,Manual,11581.365316572135
+Kia,Sedan,2005,116825,Electric,Manual,8455.05066094595
+Hyundai,Hatchback,2020,13720,Diesel,Automatic,20310.134128187845
+Land Rover,Coupe,2015,173733,Electric,Automatic,22341.44183207849
+Lamborghini,Hatchback,2017,157192,Hybrid,Automatic,64345.1918791781
+Aston Martin,Hatchback,2014,155862,Hybrid,Manual,41248.325160862834
+Ferrari,SUV,2007,63655,Diesel,Manual,76619.42201011845
+Bugatti,Sedan,2013,195715,Petrol,Automatic,54093.29561743315
+Lamborghini,Convertible,2016,98448,Hybrid,Manual,87347.89661615241
+Porsche,Sedan,2018,183446,Electric,Automatic,38844.57245827397
+Kia,Convertible,2005,178979,Electric,Manual,10812.215296006358
+Aston Martin,Sedan,2022,186143,Diesel,Manual,38212.53102778319
+Mercedes,Hatchback,2021,125507,Electric,Automatic,26676.455034362978
+Bentley,Coupe,2013,39812,Petrol,Manual,74127.33807732309
+BMW,Coupe,2013,54570,Hybrid,Manual,25283.160688761123
+Land Rover,SUV,2014,55901,Electric,Manual,45002.49651623833
+Kia,Convertible,2023,65186,Electric,Manual,20225.741532191005
+Bugatti,Convertible,2019,127066,Hybrid,Manual,117708.08144958818
+Ferrari,Convertible,2009,133364,Diesel,Automatic,55699.843842854236
+Bugatti,Hatchback,2019,186323,Electric,Manual,84607.19986036974
+Bugatti,Convertible,2006,41160,Diesel,Automatic,109029.59124770305
+Toyota,Coupe,2017,24156,Diesel,Manual,19002.760333210303
+Toyota,Hatchback,2020,81208,Electric,Manual,21374.048844799134
+Honda,Sedan,2019,154001,Petrol,Automatic,10092.934809703604
+Kia,Convertible,2014,198631,Diesel,Automatic,4928.051015436103
+Honda,Convertible,2018,190277,Electric,Manual,6726.8402253701
+Kia,Sedan,2014,100377,Diesel,Manual,13582.491448681181
+Land Rover,Convertible,2018,47863,Hybrid,Automatic,47148.82283557506
+Lamborghini,Sedan,2013,70439,Petrol,Automatic,83162.04259156389
+BMW,Hatchback,2018,143266,Petrol,Automatic,17461.792240936316
+Bugatti,Coupe,2007,126361,Hybrid,Automatic,84524.06876797281
+Land Rover,Sedan,2020,101176,Hybrid,Manual,35868.2958034649
+Lamborghini,SUV,2006,34777,Diesel,Manual,73203.52495315766
+Bentley,Sedan,2014,162255,Hybrid,Manual,46428.43509157887
+Ford,Convertible,2007,163517,Petrol,Manual,4579.246974778032
+Audi,Hatchback,2015,92201,Hybrid,Manual,19778.74962973396
+Porsche,Hatchback,2015,152270,Electric,Automatic,47222.01627018745
+Aston Martin,Sedan,2017,157483,Electric,Automatic,52406.852657522795
+Kia,Coupe,2011,186649,Diesel,Automatic,4570.114386502306
+Bentley,SUV,2021,20867,Petrol,Manual,94300.8923796452
+Ford,Hatchback,2006,67501,Electric,Automatic,11527.237832843926
+Ferrari,Convertible,2016,150338,Hybrid,Manual,70283.59073559192
+Hyundai,Convertible,2014,44422,Electric,Manual,17244.994576109882
+BMW,Coupe,2022,171280,Electric,Manual,16246.397023385074
+Aston Martin,Hatchback,2015,126544,Diesel,Automatic,50262.45588849619
+Honda,Sedan,2020,167285,Hybrid,Manual,10027.782809212622
+Honda,Convertible,2021,143439,Hybrid,Manual,14388.578598904067
+Lamborghini,Coupe,2023,40362,Hybrid,Automatic,135170.48253283656
+Aston Martin,Hatchback,2022,56588,Diesel,Manual,83194.14758262907
+Toyota,Hatchback,2007,174357,Hybrid,Automatic,7106.313707335432
+Ford,Hatchback,2020,131683,Hybrid,Manual,11943.226742013045
+Hyundai,Hatchback,2010,41307,Electric,Automatic,14934.13079384705
+Bentley,Hatchback,2016,85280,Electric,Manual,82606.4083284633
+BMW,Convertible,2015,155939,Hybrid,Manual,18626.60162736435
+Land Rover,Coupe,2019,61523,Petrol,Automatic,38991.27844775893
+Ford,Hatchback,2019,142450,Petrol,Manual,10513.958722055817
+Hyundai,SUV,2020,112669,Hybrid,Automatic,15335.398611062825
+Audi,SUV,2014,163998,Petrol,Manual,11421.343177868805
+Kia,Coupe,2016,108215,Diesel,Automatic,13419.756478971554
+Land Rover,Sedan,2017,103707,Electric,Manual,37789.683838948324
+Honda,Sedan,2008,149252,Diesel,Manual,7309.333974380967
+Land Rover,Sedan,2011,97837,Electric,Manual,31619.629595977756
+Bentley,SUV,2006,123070,Petrol,Automatic,42106.60999507605
+Honda,Sedan,2019,173003,Petrol,Automatic,8835.216579351594
+Bentley,Convertible,2012,160086,Hybrid,Automatic,42563.691510567754
+Lamborghini,Hatchback,2011,84872,Petrol,Automatic,69985.95643296883
+Toyota,SUV,2019,194574,Petrol,Automatic,6836.985784404838
+Bentley,Coupe,2018,92736,Hybrid,Manual,77388.3149528191
+Honda,Coupe,2012,10470,Hybrid,Manual,19829.896547591583
+Lamborghini,Hatchback,2016,151025,Electric,Manual,73074.39786038117
+Bentley,SUV,2017,174579,Petrol,Manual,39829.31138725957
+Audi,Sedan,2015,97969,Electric,Manual,20995.23004431727
+Land Rover,Sedan,2021,96493,Electric,Automatic,43297.82309655866
+Toyota,Convertible,2021,11523,Diesel,Manual,24639.784780365702
+Bentley,Convertible,2008,193262,Petrol,Automatic,22615.565826319584
+Lamborghini,Sedan,2012,183833,Petrol,Manual,37282.221385555866
+Ferrari,Coupe,2009,36169,Diesel,Automatic,92132.157114296
+Ford,Coupe,2020,50641,Electric,Automatic,18984.61323393788
+Mercedes,Convertible,2008,159062,Petrol,Automatic,10778.075581297704
+Hyundai,Hatchback,2019,34661,Electric,Manual,20392.973286513727
+Mercedes,Sedan,2016,149491,Diesel,Manual,17571.1447831135
+Ferrari,Convertible,2009,19457,Hybrid,Manual,107016.43690032122
+Mercedes,Convertible,2020,72600,Electric,Manual,34525.63707390457
+Ferrari,Sedan,2018,108619,Petrol,Automatic,83024.55873485708
+BMW,Sedan,2014,81102,Hybrid,Automatic,25587.675256213905
+Ferrari,Coupe,2011,38085,Electric,Automatic,114837.62255341234
+Ferrari,Hatchback,2017,102064,Electric,Automatic,107885.99106190198
+Bugatti,Hatchback,2009,186726,Hybrid,Manual,57198.35886565592
+Ferrari,Sedan,2007,142202,Hybrid,Automatic,58450.131751839624
+Audi,SUV,2019,110723,Hybrid,Manual,22889.808629827745
+Ford,Convertible,2008,138114,Petrol,Automatic,3473.239918825988
+Kia,Convertible,2019,75134,Petrol,Automatic,14881.93732547976
+Bentley,Sedan,2018,47982,Electric,Automatic,104924.61684421185
+Hyundai,SUV,2023,70185,Electric,Manual,22152.260905006675
+Toyota,Coupe,2017,38477,Diesel,Manual,17587.746221330868
+Ford,Sedan,2014,119161,Petrol,Automatic,11399.493805521346
+Honda,Sedan,2009,57709,Electric,Automatic,16312.89143799859
+Kia,Convertible,2010,164788,Hybrid,Automatic,8232.506650449488
+BMW,Sedan,2008,83137,Hybrid,Manual,20200.66984988953
+BMW,Sedan,2006,41018,Petrol,Manual,19646.25989908965
+Porsche,Sedan,2020,144133,Hybrid,Manual,47023.4215678533
+Land Rover,Convertible,2022,144681,Diesel,Automatic,29101.080197769992
+Ferrari,Coupe,2009,40371,Electric,Manual,108482.77337581819
+Ford,Coupe,2008,88021,Electric,Automatic,12461.460986595517
+Lamborghini,Sedan,2017,156877,Electric,Manual,69685.61038324644
+Bugatti,Convertible,2023,12857,Petrol,Automatic,187970.64566308496
+Mercedes,Coupe,2006,147692,Hybrid,Automatic,12165.053996299102
+Honda,Coupe,2017,13177,Diesel,Manual,21488.21206779632
+BMW,Coupe,2015,166183,Petrol,Automatic,14362.325132437774
+Hyundai,Convertible,2008,93578,Electric,Automatic,10559.959806621155
+BMW,Convertible,2019,94941,Diesel,Automatic,24369.937631908684
+Toyota,Sedan,2008,16826,Electric,Manual,17801.25266366079
+Bentley,Hatchback,2013,149962,Electric,Automatic,54820.22356753467
+BMW,Coupe,2011,87428,Petrol,Manual,19503.40533588585
+Toyota,Hatchback,2023,131044,Electric,Manual,17294.493155880242
+Ford,Convertible,2023,194103,Diesel,Automatic,6980.681187024333
+Ford,Convertible,2010,80020,Electric,Manual,13371.679503432557
+Bugatti,Convertible,2010,10495,Hybrid,Automatic,153401.42529847327
+Land Rover,Hatchback,2019,33481,Electric,Manual,57828.574098614954
+Porsche,Convertible,2019,147339,Petrol,Automatic,37053.53108844493
+Kia,Sedan,2013,122897,Diesel,Manual,10085.841247217966
+BMW,Convertible,2008,142815,Petrol,Automatic,11575.030576354484
+Hyundai,SUV,2022,190872,Hybrid,Automatic,7886.130477347837
+BMW,Hatchback,2022,108475,Electric,Automatic,26906.83508740708
+Porsche,SUV,2009,184845,Petrol,Automatic,21394.346517226382
+Aston Martin,Convertible,2015,62042,Petrol,Manual,65161.561117793615
+Hyundai,Sedan,2009,54476,Petrol,Manual,13512.857250000086
+Audi,Coupe,2008,33552,Petrol,Automatic,18559.74658672054
+Ferrari,Convertible,2016,181844,Hybrid,Manual,55936.01367977058
+Kia,Sedan,2006,179802,Hybrid,Automatic,5104.471751059403
+Audi,Hatchback,2017,165020,Electric,Automatic,15717.513206629013
+Aston Martin,SUV,2014,74093,Electric,Manual,76507.79134330143
+Aston Martin,SUV,2013,74123,Diesel,Manual,59475.92664569797
+Porsche,SUV,2014,21535,Hybrid,Automatic,71642.98840296062
+BMW,Hatchback,2011,71490,Petrol,Manual,18246.291762979723
+Porsche,Sedan,2008,51562,Petrol,Automatic,47389.360542653325
+Porsche,Hatchback,2023,124042,Diesel,Manual,51886.75294392859
+Aston Martin,SUV,2014,94080,Petrol,Manual,53159.16885800622
+Kia,Convertible,2007,194607,Diesel,Manual,5546.8634027441085
+Audi,Coupe,2023,46269,Electric,Manual,33077.756675920464
+Mercedes,Hatchback,2006,85674,Hybrid,Manual,15742.562218852427
+BMW,Hatchback,2014,47462,Diesel,Automatic,22434.539404220344
+Aston Martin,Sedan,2006,139199,Petrol,Manual,30486.127836690543
+Audi,Sedan,2006,28147,Diesel,Manual,18034.02184121504
+Land Rover,Hatchback,2021,181600,Electric,Automatic,25697.681492092925
+Mercedes,SUV,2020,82095,Petrol,Automatic,26076.72194606567
+Mercedes,Coupe,2020,95925,Electric,Automatic,27545.91598700294
+Ford,Sedan,2018,71381,Electric,Manual,19782.477826060764
+Bugatti,SUV,2011,104468,Diesel,Manual,96427.4867332753
+BMW,Convertible,2015,68749,Electric,Automatic,24516.796651677225
+Mercedes,Sedan,2005,174744,Petrol,Automatic,8944.850489076307
+Aston Martin,SUV,2015,18731,Electric,Automatic,96480.78532724995
+Ford,SUV,2008,129647,Electric,Automatic,11627.621267487722
+Audi,Coupe,2011,190584,Diesel,Manual,8704.523983466901
+Land Rover,Coupe,2019,56024,Electric,Manual,51928.19384419313
+Toyota,Convertible,2022,121712,Hybrid,Manual,16762.14522082096
+BMW,SUV,2016,106121,Diesel,Manual,21014.78644173366
+Kia,SUV,2021,8832,Diesel,Manual,17802.006097546797
+Porsche,Coupe,2005,37332,Petrol,Automatic,41794.045777109604
+Hyundai,Sedan,2015,17467,Petrol,Manual,17063.731803359082
+Hyundai,Sedan,2005,46025,Petrol,Automatic,12563.164366517236
+Audi,Hatchback,2019,149179,Petrol,Automatic,15154.530526368757
+Lamborghini,Coupe,2014,82994,Hybrid,Automatic,88530.2630899363
+Lamborghini,Hatchback,2011,99202,Diesel,Manual,67196.34421214007
+Audi,Coupe,2006,48481,Electric,Automatic,19930.24853460779
+Aston Martin,Convertible,2014,138653,Petrol,Manual,43512.52028757515
+Mercedes,SUV,2008,80118,Petrol,Automatic,17032.793042568912
+Bugatti,Convertible,2016,129010,Petrol,Manual,95137.36986208115
+BMW,Coupe,2023,187710,Electric,Automatic,17202.518888181814
+Hyundai,SUV,2015,128714,Petrol,Manual,12252.82985064049
+Hyundai,Sedan,2012,144490,Electric,Automatic,10452.08560730476
+Bugatti,Sedan,2022,165185,Diesel,Automatic,90521.28545822696
+Mercedes,Hatchback,2015,89363,Diesel,Automatic,23763.3931585204
+Hyundai,Coupe,2015,128607,Diesel,Automatic,8794.989307052972
+Porsche,Coupe,2017,68044,Hybrid,Manual,65418.23893433361
+Kia,Sedan,2007,197102,Electric,Manual,3147.6147217052285
+BMW,Convertible,2016,16814,Petrol,Manual,25236.404521428005
+Bentley,SUV,2007,104340,Petrol,Automatic,48053.16881959471
+Hyundai,Convertible,2014,15024,Petrol,Automatic,16686.50402046105
+Audi,Convertible,2021,199360,Petrol,Automatic,8135.7604255405995
+Kia,Sedan,2006,114236,Hybrid,Automatic,10824.089171940584
+Hyundai,Sedan,2021,62836,Petrol,Automatic,14648.267940706986
+Ferrari,Sedan,2020,12435,Hybrid,Automatic,152795.74591250013
+Land Rover,Hatchback,2006,75601,Electric,Manual,31744.515126593506
+Porsche,Convertible,2010,125871,Diesel,Manual,39064.576050124044
+Kia,Coupe,2014,139479,Petrol,Manual,8007.6134842493175
+Ford,SUV,2014,103943,Diesel,Manual,10888.34431922995
+Bentley,Hatchback,2012,37940,Electric,Manual,86534.3722278623
+Land Rover,Coupe,2005,10666,Electric,Manual,38009.42830996025
+Honda,Convertible,2017,42122,Petrol,Manual,18310.37697797635
+Audi,Sedan,2013,123647,Electric,Manual,19450.26563290421
+Audi,Convertible,2014,161164,Diesel,Automatic,14151.701469443136
+BMW,SUV,2019,134753,Petrol,Automatic,17577.43239299759
+Bugatti,Hatchback,2009,128402,Hybrid,Automatic,88340.79087735876
+Land Rover,Hatchback,2020,106190,Petrol,Automatic,32507.21266107042
+Kia,SUV,2017,105468,Diesel,Automatic,13297.245053329352
+Mercedes,Coupe,2022,134207,Petrol,Automatic,18444.058564350016
+Audi,Coupe,2015,31505,Petrol,Automatic,21098.69550362712
+Kia,Hatchback,2013,41713,Diesel,Manual,13246.793685838076
+Aston Martin,Hatchback,2020,190459,Petrol,Manual,33620.89957637998
+Kia,Sedan,2006,48169,Petrol,Automatic,8623.746691292128
+Aston Martin,Coupe,2006,82511,Diesel,Manual,44287.84576059372
+Ferrari,SUV,2016,187814,Electric,Manual,57255.280975447255
+Toyota,Coupe,2012,45522,Diesel,Manual,17459.323816448185
+Toyota,Sedan,2013,104397,Petrol,Manual,13254.451290795569
+Honda,Hatchback,2016,8880,Hybrid,Manual,22009.597938388375
+Ford,Hatchback,2013,179526,Hybrid,Automatic,8548.368482456337
+Honda,Sedan,2014,191783,Diesel,Manual,7697.003865950454
+Aston Martin,SUV,2006,48539,Hybrid,Automatic,56988.84746430054
+Land Rover,Hatchback,2020,19799,Petrol,Automatic,46035.858240418405
+Hyundai,Convertible,2011,109843,Petrol,Automatic,11825.239828433558
+Mercedes,Hatchback,2006,196174,Diesel,Manual,4364.736292796514
+Hyundai,Convertible,2005,186798,Petrol,Automatic,3458.575696594121
+Lamborghini,Sedan,2023,53784,Electric,Automatic,139446.52781788513
+Hyundai,Sedan,2008,118034,Petrol,Automatic,9068.42966097902
+BMW,Hatchback,2006,179405,Diesel,Automatic,10482.57578915479
+Hyundai,Coupe,2018,176900,Electric,Manual,12327.80940628222
+Honda,Convertible,2006,59362,Electric,Automatic,14127.454615694805
+Audi,SUV,2019,58997,Hybrid,Automatic,26844.371182965246
+Porsche,Hatchback,2016,186413,Petrol,Automatic,27736.642890922765
+Audi,SUV,2009,155145,Diesel,Automatic,10125.385592506618
+Toyota,Hatchback,2011,107399,Hybrid,Manual,11359.032291916184
+Porsche,Coupe,2014,19549,Hybrid,Automatic,73277.69610060398
+Bugatti,Coupe,2018,61920,Petrol,Automatic,138633.0664380027
+Mercedes,Coupe,2018,156388,Petrol,Automatic,15188.794430735277
+Mercedes,Coupe,2009,162255,Diesel,Automatic,12603.968083077138
+BMW,Sedan,2022,98860,Hybrid,Automatic,23216.244430692703
+Land Rover,Sedan,2018,29624,Diesel,Automatic,45234.47413512919
+Honda,Convertible,2006,198587,Hybrid,Manual,4905.612533928514
+Toyota,SUV,2016,51705,Hybrid,Automatic,17752.27836676322
+Ferrari,Hatchback,2010,94326,Hybrid,Manual,82432.7227553773
+Lamborghini,Hatchback,2008,162828,Petrol,Manual,42904.995553911474
+Land Rover,Sedan,2017,65390,Hybrid,Automatic,43498.897188521325
+Mercedes,Hatchback,2008,73369,Hybrid,Manual,22521.327908217667
+Audi,Sedan,2018,14589,Hybrid,Automatic,32087.183031925208
+Hyundai,Convertible,2020,118012,Electric,Manual,15819.897974469328
+Hyundai,SUV,2008,150188,Petrol,Automatic,4075.3507366367267
+Bugatti,Convertible,2005,78181,Electric,Manual,106281.19357489202
+Toyota,Coupe,2017,180858,Petrol,Manual,9138.687249968803
+Honda,Coupe,2008,128711,Diesel,Automatic,9909.681971801301
+Honda,Coupe,2022,81425,Electric,Manual,22838.30128390456
+Ford,Convertible,2010,166358,Diesel,Manual,5668.071525550232
+Aston Martin,Hatchback,2007,20994,Hybrid,Manual,67202.73302311155
+Bentley,SUV,2017,116915,Diesel,Manual,59369.743494011076
+Mercedes,Coupe,2020,127961,Diesel,Manual,20327.13061524141
+Honda,Coupe,2009,109672,Diesel,Automatic,10394.128289147086
+Bugatti,Coupe,2008,31639,Diesel,Manual,121519.58437107343
+Audi,SUV,2012,22205,Petrol,Manual,23074.34688260052
+Toyota,Coupe,2023,61677,Electric,Automatic,24775.42948156746
+Lamborghini,SUV,2018,37930,Petrol,Automatic,100839.94071816893
+Ford,Coupe,2011,78313,Petrol,Automatic,12418.878469488081
+Bugatti,Convertible,2018,118153,Petrol,Manual,104633.31248444182
+Kia,Convertible,2010,23316,Diesel,Manual,16198.59283742865
+BMW,SUV,2016,163376,Petrol,Manual,14813.354556510554
+Lamborghini,Convertible,2020,101058,Electric,Manual,103634.34163964151
+Aston Martin,SUV,2021,92876,Petrol,Automatic,65413.09975848588
+Kia,Convertible,2017,90366,Hybrid,Automatic,15407.442369240609
+Ferrari,Convertible,2018,18403,Diesel,Manual,129202.0073694254
+Aston Martin,SUV,2011,85052,Hybrid,Manual,59237.18601211839
+Hyundai,Hatchback,2018,78495,Electric,Manual,18116.29947970238
+BMW,Convertible,2019,168004,Electric,Manual,19548.98456336099
+Mercedes,Coupe,2016,101090,Electric,Automatic,24951.665500160198
+Audi,Hatchback,2021,41701,Electric,Automatic,31682.893645114316
+BMW,SUV,2013,139457,Petrol,Manual,15266.537243258254
+Aston Martin,Hatchback,2019,62241,Diesel,Automatic,71355.76485805326
+Bentley,Sedan,2016,146439,Electric,Manual,60685.55259084431
+Kia,Sedan,2006,70030,Hybrid,Manual,11896.54985281307
+Mercedes,Convertible,2009,182577,Electric,Automatic,8740.707414581664
+Porsche,Convertible,2017,169404,Diesel,Manual,32869.859010584456
+Bentley,Coupe,2012,171340,Hybrid,Automatic,43123.44978841198
+Hyundai,Hatchback,2018,161635,Hybrid,Manual,7646.452103926093
+Bentley,Sedan,2019,110185,Hybrid,Automatic,73606.45892242414
+Ford,Convertible,2015,41404,Petrol,Manual,13969.612650009323
+Ford,Hatchback,2005,60182,Electric,Automatic,11886.752543907352
+Ferrari,Convertible,2007,37991,Petrol,Manual,83520.848430641
+Aston Martin,Convertible,2021,109601,Hybrid,Manual,68881.12571867922
+Toyota,Sedan,2023,183735,Petrol,Automatic,10274.276532844384
+Lamborghini,Sedan,2018,70886,Petrol,Manual,90812.47253536023
+Lamborghini,Convertible,2012,127002,Petrol,Automatic,55577.83122885356
+Porsche,SUV,2017,88848,Electric,Automatic,63848.656789653505
+Porsche,Convertible,2007,160199,Hybrid,Manual,30832.273388463356
+Mercedes,Convertible,2009,62692,Hybrid,Manual,22939.713822518606
+Hyundai,Coupe,2013,42500,Electric,Manual,16179.467466065274
+Honda,Coupe,2010,38785,Petrol,Manual,14111.71454811471
+Ferrari,Coupe,2006,89146,Petrol,Automatic,63489.52254492592
+Ford,SUV,2017,52997,Diesel,Manual,17132.13307137497
+Mercedes,SUV,2009,12170,Diesel,Manual,23886.52619967623
+Honda,Convertible,2012,149375,Diesel,Manual,6795.0450815942695
+Lamborghini,Coupe,2005,76743,Electric,Automatic,73064.24018516768
+Toyota,SUV,2016,40187,Hybrid,Manual,22240.762553905057
+Bentley,Sedan,2015,137965,Diesel,Automatic,52322.59044766082
+Ford,Convertible,2011,149825,Hybrid,Manual,9833.346397387746
+Mercedes,Hatchback,2019,43090,Hybrid,Automatic,32807.99638280084
+BMW,Convertible,2015,64412,Hybrid,Manual,24621.26625690908
+Honda,Hatchback,2020,61030,Electric,Manual,21565.57139331846
+Bentley,Coupe,2007,22509,Electric,Automatic,82089.03309645317
+Ford,Hatchback,2018,73653,Electric,Manual,20093.847678353643
+Lamborghini,Coupe,2007,173001,Electric,Manual,44869.7634526166
+Bugatti,Sedan,2005,134626,Diesel,Manual,69953.94696429139
+Hyundai,Hatchback,2019,184363,Petrol,Automatic,7422.002108665584
+Honda,Convertible,2005,9042,Petrol,Manual,12609.046575097645
+Lamborghini,Coupe,2021,198646,Petrol,Automatic,45638.62545791433
+Ford,Convertible,2006,42201,Diesel,Automatic,9007.548405356589
+Honda,SUV,2010,19016,Petrol,Automatic,15935.334141848032
+Ferrari,Coupe,2012,30022,Diesel,Manual,103562.35441105005
+Bentley,Hatchback,2020,32938,Diesel,Automatic,98314.59647980705
+Land Rover,Coupe,2023,179750,Diesel,Automatic,23658.68503797529
+Ford,Convertible,2005,123171,Petrol,Manual,7768.093004762488
+Ferrari,Sedan,2007,66720,Hybrid,Automatic,84134.94269631985
+Kia,Coupe,2007,110514,Petrol,Automatic,6679.163561818873
+Mercedes,Hatchback,2009,192877,Petrol,Manual,10303.94570171829
+Bugatti,SUV,2016,138058,Electric,Manual,109917.4317644798
+Porsche,Sedan,2016,81478,Diesel,Automatic,55605.29007122155
+Bentley,SUV,2017,148233,Hybrid,Manual,55645.673611629034
+Honda,Coupe,2013,156761,Electric,Manual,8132.720495442862
+Hyundai,Convertible,2011,132101,Hybrid,Manual,9836.518117144076
+Lamborghini,Convertible,2008,99699,Hybrid,Automatic,68284.95892755946
+Porsche,Hatchback,2023,196996,Diesel,Automatic,30021.890039063313
+BMW,Convertible,2023,104273,Petrol,Manual,20868.62126173609
+Lamborghini,Sedan,2010,68745,Diesel,Automatic,77052.4161051426
+Honda,Convertible,2017,137283,Diesel,Manual,11982.477601741213
+Bugatti,Hatchback,2015,136301,Electric,Manual,110345.95663388108
+Aston Martin,Coupe,2017,123972,Diesel,Manual,52117.55065853232
+Lamborghini,Coupe,2017,184614,Petrol,Manual,43764.15237453661
+Aston Martin,Convertible,2019,150417,Hybrid,Manual,54745.157778997156
+Mercedes,SUV,2017,106489,Diesel,Automatic,21032.22473962787
+Bugatti,Coupe,2015,36819,Hybrid,Automatic,160821.8259547968
+Ford,Convertible,2023,52779,Diesel,Automatic,19216.5463128152
+Ferrari,Hatchback,2012,97244,Hybrid,Automatic,85372.72283053333
+BMW,Convertible,2012,70584,Diesel,Manual,20073.404387375267
+Audi,Coupe,2014,156022,Electric,Manual,18084.600375908976
+Honda,Hatchback,2020,151245,Hybrid,Automatic,10741.296272993091
+Toyota,Convertible,2023,63032,Diesel,Automatic,20435.40360319056
+Audi,Sedan,2015,120074,Diesel,Manual,14779.256462607234
+Lamborghini,Hatchback,2017,104273,Electric,Manual,94781.52964290595
+Porsche,Sedan,2013,33036,Electric,Manual,76606.59472484255
+Honda,SUV,2023,76356,Electric,Automatic,22348.225343582835
+Ferrari,Hatchback,2020,150364,Hybrid,Manual,79411.8638927826
+Kia,Sedan,2011,8052,Hybrid,Manual,15515.00371780822
+Ferrari,Coupe,2023,49377,Electric,Automatic,154548.82926192484
+Toyota,Coupe,2016,72819,Petrol,Automatic,18273.862682337753
+BMW,SUV,2019,118689,Petrol,Automatic,19558.246509655368
+Ferrari,Hatchback,2018,151692,Diesel,Manual,67118.87572253565
+Hyundai,Hatchback,2015,35461,Petrol,Manual,15613.977860454908
+Kia,Hatchback,2014,25750,Diesel,Automatic,16253.145794816814
+Audi,SUV,2015,14472,Hybrid,Manual,27322.193319222184
+Ford,Hatchback,2010,74263,Hybrid,Manual,12855.565427216889
+Mercedes,Coupe,2006,117036,Petrol,Manual,16939.436553161795
+Hyundai,Sedan,2015,193674,Hybrid,Automatic,7547.04057516996
+Land Rover,Coupe,2023,30523,Electric,Automatic,58828.49506303569
+Kia,Coupe,2010,166838,Electric,Manual,8914.829622369616
+Ford,Sedan,2018,108262,Petrol,Manual,14413.767649541918
+Ford,Coupe,2010,71060,Petrol,Manual,10388.054729770909
+Honda,SUV,2021,14079,Diesel,Manual,21587.98245497478
+Kia,Sedan,2014,144471,Hybrid,Automatic,12069.190252437777
+BMW,Coupe,2005,65726,Diesel,Automatic,16451.548703239347
+Lamborghini,Convertible,2007,97906,Diesel,Manual,59807.60066581307
+Toyota,Coupe,2012,21532,Electric,Manual,19382.25535518228
+Land Rover,SUV,2012,127689,Electric,Automatic,30719.516022721302
+Toyota,Hatchback,2019,48162,Electric,Manual,23289.33324487406
+Audi,Coupe,2011,139821,Electric,Automatic,12236.038477264847
+Audi,Hatchback,2015,16353,Diesel,Manual,23452.920727850615
+Toyota,Convertible,2011,117313,Electric,Automatic,12749.54187722595
+Ferrari,Coupe,2008,33477,Hybrid,Manual,96897.63736025608
+BMW,Sedan,2016,160642,Electric,Manual,15482.801049450032
+Aston Martin,Hatchback,2010,91373,Electric,Automatic,63601.58084295514
+Ferrari,Convertible,2018,147509,Electric,Automatic,84504.35972049917
+Porsche,Sedan,2016,174176,Petrol,Manual,26256.248065508484
+Ferrari,Sedan,2015,199442,Hybrid,Manual,45986.31313316925
+Mercedes,Sedan,2023,9551,Hybrid,Automatic,41080.4729889692
+Bentley,Sedan,2009,73359,Diesel,Automatic,56937.900099095044
+Lamborghini,Coupe,2018,190952,Diesel,Manual,46383.643458303915
+Mercedes,Coupe,2020,148988,Electric,Manual,18683.644012290122
+Honda,Coupe,2017,131150,Petrol,Automatic,12922.067686655555
+Bentley,Convertible,2008,177517,Diesel,Automatic,33028.01097258432
+Bentley,Convertible,2015,52636,Diesel,Automatic,81448.53761843551
+Kia,Convertible,2021,34685,Electric,Automatic,19829.452718650635
+BMW,SUV,2011,56134,Electric,Automatic,23344.736522249794
+BMW,Convertible,2018,93916,Diesel,Manual,22966.345651379095
+Bentley,Coupe,2015,112967,Diesel,Manual,60689.41508259897
+Porsche,Coupe,2013,99455,Hybrid,Automatic,52171.913492037864
+Ferrari,SUV,2017,176065,Petrol,Manual,53895.3585107914
+Kia,SUV,2022,180405,Hybrid,Manual,11458.232342947551
+Lamborghini,Convertible,2015,194937,Diesel,Automatic,40752.63059329385
+Bentley,Hatchback,2019,54756,Hybrid,Manual,94369.88352986911
+Hyundai,SUV,2023,127863,Hybrid,Manual,11789.270358111899
+Audi,Sedan,2005,66192,Diesel,Manual,14750.361892176303
+Audi,Coupe,2008,196758,Electric,Automatic,8801.888516503657
+Mercedes,Sedan,2018,53733,Diesel,Automatic,26649.91114001362
+Honda,Coupe,2018,30993,Electric,Manual,23249.430178264403
+Bugatti,Coupe,2007,166564,Diesel,Manual,56050.78354938078
+Bugatti,SUV,2021,157053,Diesel,Manual,95443.23050452076
+Audi,SUV,2007,29143,Diesel,Manual,19652.89810376874
+Aston Martin,Sedan,2020,196349,Petrol,Manual,30820.498466742534
+Ford,Coupe,2018,112044,Electric,Manual,15710.689391739126
+Mercedes,Sedan,2017,186062,Petrol,Automatic,10357.127456462775
+Bugatti,Hatchback,2019,133406,Diesel,Manual,102449.1168553211
+Audi,Sedan,2018,198960,Hybrid,Manual,10030.245242584166
+Honda,Convertible,2023,74351,Petrol,Automatic,17225.855029386345
+Bugatti,Sedan,2010,186071,Electric,Manual,65834.90671873355
+Ferrari,Convertible,2014,75309,Diesel,Manual,91891.662550344
+Ferrari,Convertible,2019,148518,Petrol,Manual,65370.73070025404
+BMW,Convertible,2010,166805,Hybrid,Manual,12186.124675661764
+Porsche,Hatchback,2014,124156,Petrol,Automatic,38531.24541912766
+BMW,Sedan,2011,81000,Electric,Manual,17697.58989382405
+Lamborghini,Sedan,2021,184704,Petrol,Automatic,54011.949497284426
+Bentley,Hatchback,2022,26576,Hybrid,Manual,112491.72311107063
+Hyundai,Coupe,2021,8320,Hybrid,Manual,21248.377368782792
+BMW,SUV,2013,146822,Electric,Automatic,14964.72245645911
+Land Rover,Sedan,2014,108002,Hybrid,Manual,30008.951447954238
+Bugatti,SUV,2014,189535,Diesel,Automatic,59809.95152762881
+Aston Martin,Hatchback,2011,31572,Hybrid,Automatic,75254.87838618005
+Kia,Coupe,2020,22948,Diesel,Automatic,18548.01299267848
+Audi,Coupe,2022,121528,Petrol,Manual,18029.34181614799
+Kia,Coupe,2010,174898,Diesel,Manual,8180.612965532081
+Land Rover,Hatchback,2005,94051,Diesel,Manual,21867.795204197373
+Honda,Convertible,2005,32867,Petrol,Manual,12086.1007183635
+BMW,Convertible,2016,196303,Hybrid,Automatic,10115.568262180528
+Hyundai,SUV,2006,49678,Diesel,Manual,13591.932651428853
+Honda,Convertible,2008,112561,Hybrid,Manual,12541.695640053771
+Ford,Convertible,2021,17963,Petrol,Automatic,19544.13301569995
+Ford,Coupe,2008,54434,Electric,Automatic,14252.666757193912
+Kia,Coupe,2015,71617,Hybrid,Manual,14899.90816504489
+Bentley,SUV,2008,156341,Hybrid,Automatic,39614.700932083804
+Mercedes,Sedan,2005,122569,Electric,Automatic,13648.56050201599
+Bentley,SUV,2011,102352,Electric,Automatic,67796.55157713807
+Bugatti,SUV,2022,84732,Petrol,Automatic,137086.38452963345
+Land Rover,Hatchback,2013,112648,Hybrid,Automatic,32771.37200406922
+Ferrari,Hatchback,2007,86494,Hybrid,Manual,76726.2619661439
+Lamborghini,SUV,2012,82225,Petrol,Manual,69042.33002480546
+Bentley,SUV,2023,87867,Hybrid,Manual,88382.58292522642
+Porsche,SUV,2008,173600,Diesel,Manual,21555.317339922614
+Lamborghini,Convertible,2022,83972,Diesel,Manual,97863.86391852165
+Land Rover,Hatchback,2015,101261,Diesel,Manual,28155.403488715932
+Lamborghini,SUV,2018,95748,Hybrid,Manual,94293.92083557278
+Hyundai,Coupe,2022,169404,Diesel,Automatic,8850.426387590589
+BMW,Coupe,2020,129481,Diesel,Manual,20208.937877043336
+Hyundai,Convertible,2007,134529,Petrol,Manual,7158.213580989058
+Lamborghini,Convertible,2019,7251,Petrol,Manual,118949.39134778274
+Honda,Sedan,2008,181789,Electric,Automatic,10551.400663904018
+Ford,Sedan,2009,104108,Electric,Manual,12604.908830787754
+Lamborghini,Sedan,2021,163099,Electric,Manual,73970.05392374613
+Hyundai,Convertible,2011,102382,Electric,Automatic,11217.200939897935
+Aston Martin,Convertible,2020,14583,Petrol,Manual,85002.89772649556
+Land Rover,Convertible,2018,55387,Petrol,Manual,40010.08044758815
+Honda,Coupe,2020,28104,Petrol,Automatic,20696.93519675229
+Hyundai,Convertible,2011,17224,Diesel,Manual,17259.6633084235
+Bentley,Coupe,2013,65624,Diesel,Automatic,70328.03938995423
+Audi,Sedan,2008,192130,Electric,Manual,8833.868943840684
+Kia,Sedan,2015,109320,Diesel,Manual,12111.975418155474
+Mercedes,Sedan,2006,165371,Hybrid,Manual,11430.717296694089
+Ferrari,SUV,2016,83572,Petrol,Automatic,90120.12890111066
+Hyundai,SUV,2016,90469,Electric,Automatic,17389.454380278064
+Porsche,Hatchback,2008,82928,Electric,Automatic,50802.49988042432
+Mercedes,Hatchback,2022,9141,Hybrid,Manual,42949.02185972211
+Land Rover,Hatchback,2011,159422,Diesel,Manual,20957.360101432278
+Aston Martin,SUV,2005,75871,Electric,Automatic,53817.48650914661
+Toyota,SUV,2017,141149,Diesel,Automatic,12761.088912586907
+Hyundai,Hatchback,2010,51015,Diesel,Manual,13156.480330470275
+Audi,Hatchback,2010,195252,Hybrid,Manual,9020.369389206442
+Mercedes,Convertible,2016,176929,Electric,Manual,18819.719184709516
+Ferrari,Hatchback,2012,195912,Diesel,Manual,40746.198691486046
+Lamborghini,Convertible,2023,64902,Diesel,Automatic,109939.90145905342
+Hyundai,Coupe,2009,10577,Hybrid,Manual,14153.45477460709
+BMW,SUV,2022,25002,Hybrid,Manual,34093.09589932167
+Aston Martin,Hatchback,2009,55711,Diesel,Manual,57409.30475137726
+Land Rover,SUV,2014,44451,Hybrid,Manual,41540.87293152141
+Kia,SUV,2005,185175,Diesel,Manual,5380.0030749191665
+Audi,SUV,2014,164719,Electric,Manual,15755.202907442057
+Bugatti,Coupe,2009,39831,Petrol,Manual,117725.56549564842
+Bugatti,Sedan,2016,101498,Hybrid,Automatic,125293.15734946745
+Porsche,Hatchback,2011,133949,Petrol,Automatic,32118.587739000155
+Mercedes,Sedan,2013,100119,Diesel,Automatic,22476.822097996086
+Audi,Sedan,2016,71830,Diesel,Manual,19171.060766521394
+Honda,Sedan,2005,85632,Diesel,Automatic,7937.836938816312
+Ferrari,SUV,2015,41833,Petrol,Manual,105658.30838995034
+Kia,Convertible,2019,29398,Diesel,Manual,19540.25989160622
+Lamborghini,SUV,2006,66554,Hybrid,Manual,74169.37211183929
+Hyundai,SUV,2011,55755,Electric,Manual,15371.17230381979
+Hyundai,Sedan,2016,153778,Electric,Automatic,10379.737653907117
+Bugatti,SUV,2022,158412,Hybrid,Manual,103685.61056250852
+Hyundai,Sedan,2007,69994,Electric,Manual,12244.165718586875
+Land Rover,Convertible,2011,68884,Petrol,Automatic,29876.888208453915
+Kia,Hatchback,2015,89361,Diesel,Automatic,10471.345662090866
+BMW,Sedan,2022,22482,Diesel,Automatic,31405.774026041316
+Toyota,Convertible,2016,59225,Diesel,Manual,14167.922626703705
+Porsche,Hatchback,2010,194921,Petrol,Automatic,21080.151678150472
+Ford,Coupe,2009,79854,Petrol,Manual,11034.191941626488
+Bentley,Sedan,2005,46256,Petrol,Manual,56905.55315439777
+Porsche,Sedan,2016,113721,Hybrid,Automatic,52199.87118304885
+Mercedes,Coupe,2015,86110,Petrol,Automatic,20501.464399626933
+BMW,Coupe,2008,118606,Electric,Automatic,16765.015017450405
+Porsche,Sedan,2022,19650,Hybrid,Manual,91395.42346876668
+Lamborghini,Coupe,2008,182190,Hybrid,Manual,40255.44693981751
+Bugatti,SUV,2021,33930,Hybrid,Manual,192863.5408788174
+Aston Martin,Hatchback,2006,105400,Petrol,Manual,39018.52716030691
+Mercedes,Hatchback,2006,16801,Hybrid,Manual,23919.507802215005
+Hyundai,Hatchback,2016,56360,Petrol,Manual,13361.539663390502
+Audi,SUV,2010,92908,Petrol,Automatic,14461.17389406005
+Lamborghini,Coupe,2014,152631,Hybrid,Manual,59239.69967306693
+Mercedes,Convertible,2020,37334,Diesel,Automatic,29896.74107433821
+Aston Martin,Coupe,2018,18288,Diesel,Automatic,88398.14389629371
+Ferrari,Sedan,2011,158470,Hybrid,Automatic,58101.14122746909
+Hyundai,Hatchback,2023,17191,Diesel,Automatic,20440.3857233375
+Porsche,Coupe,2021,23051,Electric,Automatic,94637.40912574065
+Porsche,Convertible,2013,66715,Electric,Manual,65309.920663996396
+Mercedes,Sedan,2017,15737,Petrol,Manual,31781.029179084107
+Audi,SUV,2009,70140,Diesel,Manual,18416.34071438361
+Ferrari,SUV,2009,161323,Electric,Manual,59293.89883096726
+Hyundai,Convertible,2014,187047,Hybrid,Automatic,6301.758566724032
+Aston Martin,Sedan,2014,10147,Diesel,Automatic,78833.82213732493
+Toyota,Hatchback,2011,55508,Electric,Automatic,17330.13763221156
+Porsche,Coupe,2019,57224,Electric,Manual,79693.96469820486
+Aston Martin,Sedan,2011,24643,Hybrid,Manual,77026.2761120873
+BMW,SUV,2019,43967,Petrol,Manual,27219.969187355764
+Porsche,Convertible,2007,108535,Hybrid,Manual,42245.64504899408
+Aston Martin,Convertible,2023,45733,Petrol,Automatic,82661.67018432479
+Honda,Coupe,2014,39808,Electric,Automatic,18959.642258974425
+Bugatti,Convertible,2019,63959,Petrol,Manual,140693.29753004143
+Bentley,Convertible,2007,137921,Electric,Manual,47440.52394483423
+Kia,Sedan,2010,73178,Electric,Automatic,14365.559779747002
+Bugatti,Hatchback,2016,196812,Diesel,Automatic,59696.11824444975
+Land Rover,Coupe,2019,117255,Petrol,Automatic,29064.43833997279

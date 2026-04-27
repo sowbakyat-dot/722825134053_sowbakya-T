@@ -1,0 +1,68 @@
+{% extends 'base.html' %}
+{% block title %}About — CarInvest AI{% endblock %}
+
+{% block content %}
+<div class="container py-4" style="max-width: 800px;">
+  <h2 class="fw-bold text-center mb-4"><i class="fas fa-info-circle me-2 text-primary"></i>About This Project</h2>
+
+  <div class="card shadow border-0 mb-4">
+    <div class="card-body p-4">
+      <h5 class="fw-bold">What is CarInvest AI?</h5>
+      <p class="text-muted">
+        CarInvest AI is a machine learning web application that predicts the resale price of a car
+        and advises whether it is a good investment. It uses a Random Forest regression model
+        trained on synthetic car market data.
+      </p>
+    </div>
+  </div>
+
+  <!-- Tech Stack -->
+  <div class="card shadow border-0 mb-4">
+    <div class="card-header bg-dark text-white fw-semibold">Tech Stack</div>
+    <div class="card-body">
+      <div class="row g-3 text-center">
+        <div class="col-6 col-md-3">
+          <div class="tech-badge"><i class="fab fa-python fa-2x text-warning"></i><p class="mt-1 mb-0 small fw-semibold">Python</p></div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="tech-badge"><i class="fas fa-server fa-2x text-success"></i><p class="mt-1 mb-0 small fw-semibold">Django</p></div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="tech-badge"><i class="fas fa-robot fa-2x text-primary"></i><p class="mt-1 mb-0 small fw-semibold">Scikit-learn</p></div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="tech-badge"><i class="fab fa-bootstrap fa-2x text-purple"></i><p class="mt-1 mb-0 small fw-semibold">Bootstrap 5</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ML Details -->
+  <div class="card shadow border-0 mb-4">
+    <div class="card-header bg-primary text-white fw-semibold">Machine Learning Details</div>
+    <div class="card-body">
+      <table class="table table-borderless mb-0">
+        <tbody>
+          <tr><td class="text-muted fw-semibold">Algorithm</td><td>Random Forest Regressor (best model selected automatically)</td></tr>
+          <tr><td class="text-muted fw-semibold">Features</td><td>Brand, Model, Year, Mileage, Fuel Type, Transmission</td></tr>
+          <tr><td class="text-muted fw-semibold">Target</td><td>Selling Price (USD)</td></tr>
+          <tr><td class="text-muted fw-semibold">Evaluation</td><td>MAE, RMSE, R² Score</td></tr>
+          <tr><td class="text-muted fw-semibold">Model Saving</td><td>Pickle (.pkl)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Investment Logic -->
+  <div class="card shadow border-0">
+    <div class="card-header bg-success text-white fw-semibold">Investment Decision Logic</div>
+    <div class="card-body">
+      <p class="mb-2">The investment verdict is based on comparing the predicted resale price against the <strong>median market price</strong>:</p>
+      <ul class="mb-0">
+        <li><span class="badge bg-success">Good Investment</span> — Predicted price ≥ 90% of market median</li>
+        <li><span class="badge bg-danger">Not a Good Investment</span> — Predicted price &lt; 90% of market median</li>
+      </ul>
+    </div>
+  </div>
+</div>
+{% endblock %}
